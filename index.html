@@ -1,0 +1,1750 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>氧化還原期末複習｜1-1～1-4 互動學習站</title>
+<meta name="description" content="氧化數、氧化還原平衡、滴定、電化電池、電位、商用電池、電解與電鍍：重點筆記、閃卡、計算機、電位表與標記題題庫。">
+<style>
+:root{
+  --bg:#eef2f5; --surface:#ffffff; --surface2:#f4f8f9; --ink:#16283a; --muted:#5b7186;
+  --navy:#12314e; --navy2:#0d2438; --teal:#0e7c86; --teal-soft:#e0f2f2; --amber:#d98a16;
+  --amber-soft:#fdf0da; --red:#c0392b; --red-soft:#fdecea; --green:#1e7d46; --green-soft:#e4f4ea;
+  --border:#d7e1e8; --shadow:0 6px 22px rgba(18,49,78,.10); --radius:16px;
+  --fs:16px;
+}
+html[data-theme="dark"]{
+  --bg:#0c1620; --surface:#142433; --surface2:#182b3d; --ink:#e6eef5; --muted:#9db4c6;
+  --navy:#0a1d2e; --navy2:#071521; --teal:#2bb3bd; --teal-soft:#12343c; --amber:#f0a83c;
+  --amber-soft:#3a2c12; --red:#ff8a7a; --red-soft:#3d1d18; --green:#5fce8f; --green-soft:#14301f;
+  --border:#29435a; --shadow:0 6px 22px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:var(--fs);line-height:1.65;
+  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  -webkit-text-size-adjust:100%}
+h1,h2,h3,h4{line-height:1.3;margin:.2em 0 .5em}
+a{color:var(--teal)}
+sub,sup{font-size:.68em;line-height:0}
+.f{font-family:Georgia,"Times New Roman",serif;font-style:italic;white-space:nowrap}
+.eq{font-family:Georgia,"Times New Roman",serif;background:var(--surface2);border:1px solid var(--border);
+  border-radius:10px;padding:.55em .8em;margin:.6em 0;overflow-x:auto;white-space:nowrap;font-size:1.02em}
+.eq.center{text-align:center}
+mark{background:#ffe08a;color:#5a3d00;border-radius:3px;padding:0 1px}
+html[data-theme="dark"] mark{background:#8a6a14;color:#fff3d6}
+
+/* ---------- header / nav ---------- */
+header.top{position:sticky;top:0;z-index:50;background:linear-gradient(120deg,var(--navy2),var(--navy) 55%,#155263);
+  color:#fff;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.top-in{max-width:1180px;margin:0 auto;padding:.65rem 1rem .55rem;display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center}
+.brand{display:flex;align-items:center;gap:.65rem;min-width:0}
+.brand .logo{flex:0 0 auto;width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.12);
+  display:grid;place-items:center;border:1px solid rgba(255,255,255,.25)}
+.brand h1{font-size:1.12rem;margin:0;letter-spacing:.02em}
+.brand p{margin:0;font-size:.78rem;color:#bcd6e6}
+.top-tools{margin-left:auto;display:flex;gap:.45rem;align-items:center;flex-wrap:wrap}
+.countdown{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:999px;
+  padding:.28rem .8rem;font-size:.85rem;font-weight:700}
+.countdown b{color:#ffd98a}
+.icon-btn{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:10px;
+  padding:.38rem .65rem;cursor:pointer;font-size:.85rem;font-weight:600}
+.icon-btn:hover{background:rgba(255,255,255,.22)}
+nav.main{max-width:1180px;margin:0 auto;padding:0 .6rem;display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none}
+nav.main::-webkit-scrollbar{display:none}
+nav.main button{background:transparent;border:0;color:#cfe2ef;padding:.55rem .8rem;font-size:.95rem;font-weight:600;
+  cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;font-family:inherit}
+nav.main button.active{color:#fff;border-bottom-color:var(--amber)}
+nav.main button:hover{color:#fff}
+
+main{max-width:1180px;margin:0 auto;padding:1.1rem 1rem 3rem}
+section.page{display:none;animation:fade .25s ease}
+section.page.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.hero{background:linear-gradient(125deg,var(--navy),#155263 70%,var(--teal));color:#fff;border-radius:20px;
+  padding:1.4rem 1.4rem 1.2rem;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,205,110,.35),transparent 70%)}
+.hero h2{font-size:1.55rem;margin:.1em 0 .3em;position:relative;z-index:1}
+.hero p{margin:.2em 0;color:#d7e9f2;max-width:44em;position:relative;z-index:1}
+.hero .cta{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;position:relative;z-index:1}
+.btn{display:inline-block;background:var(--teal);color:#fff;border:0;border-radius:12px;padding:.6rem 1.05rem;
+  font-size:.95rem;font-weight:700;cursor:pointer;font-family:inherit;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.btn.amber{background:var(--amber);color:#2a1c00}
+.btn.ghost{background:transparent;color:var(--teal);border:1.5px solid var(--teal)}
+.btn.ghost.light{color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.small{padding:.4rem .8rem;font-size:.87rem;border-radius:10px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.grid{display:grid;gap:1rem;margin-top:1rem}
+.grid.c2{grid-template-columns:repeat(2,1fr)} .grid.c3{grid-template-columns:repeat(3,1fr)} .grid.c4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.05rem 1.15rem;box-shadow:var(--shadow)}
+.card h3{margin-top:0}
+.stat{text-align:center;padding:1rem .6rem}
+.stat .num{font-size:1.9rem;font-weight:800;color:var(--teal);line-height:1.1}
+.stat .lbl{color:var(--muted);font-size:.86rem}
+.chap{cursor:pointer;transition:transform .15s,border-color .15s;text-align:left;width:100%;font-family:inherit;color:var(--ink)}
+.chap:hover{transform:translateY(-3px);border-color:var(--teal)}
+.chap .tag{display:inline-block;background:var(--teal-soft);color:var(--teal);font-weight:800;border-radius:8px;
+  padding:.1rem .55rem;font-size:.82rem;margin-bottom:.45rem}
+.chap p{margin:.3em 0 0;color:var(--muted);font-size:.92rem}
+.callout{border-left:5px solid var(--amber);background:var(--amber-soft);border-radius:10px;padding:.7rem 1rem;margin:.8rem 0}
+.callout.teal{border-color:var(--teal);background:var(--teal-soft)}
+.callout.red{border-color:var(--red);background:var(--red-soft)}
+.callout p{margin:.25em 0}
+.muted{color:var(--muted)} .small{font-size:.88rem}
+.kbd-row{display:flex;gap:.5rem;flex-wrap:wrap}
+.pill{display:inline-block;background:var(--surface2);border:1px solid var(--border);border-radius:999px;padding:.15rem .7rem;font-size:.85rem}
+.pill b{color:var(--teal)}
+
+/* ---------- notes ---------- */
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:.8rem 0}
+.searchbox{flex:1 1 260px;display:flex;align-items:center;gap:.5rem;background:var(--surface);
+  border:1.5px solid var(--border);border-radius:12px;padding:.5rem .8rem}
+.searchbox input{flex:1;border:0;outline:0;background:transparent;color:var(--ink);font-size:1rem;font-family:inherit;min-width:0}
+details.note-block{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  margin:.8rem 0;box-shadow:var(--shadow);overflow:hidden}
+details.note-block>summary{cursor:pointer;padding:.95rem 1.15rem;font-weight:800;font-size:1.06rem;list-style:none;
+  display:flex;gap:.6rem;align-items:center}
+details.note-block>summary::-webkit-details-marker{display:none}
+details.note-block>summary .chev{margin-left:auto;color:var(--muted);transition:transform .2s;flex:0 0 auto}
+details.note-block[open]>summary .chev{transform:rotate(90deg)}
+details.note-block>summary .tag{background:var(--teal-soft);color:var(--teal);border-radius:8px;padding:.08rem .55rem;font-size:.8rem;flex:0 0 auto}
+.note-body{padding:0 1.15rem 1.1rem;border-top:1px solid var(--border)}
+.note-body h4{color:var(--navy);margin:1.1em 0 .35em;font-size:1.02rem}
+html[data-theme="dark"] .note-body h4{color:#9fd8de}
+.note-body ul,.note-body ol{margin:.35em 0 .7em;padding-left:1.35em}
+.note-body li{margin:.28em 0}
+.tblwrap{overflow-x:auto;margin:.7rem 0;border:1px solid var(--border);border-radius:12px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.93rem}
+th,td{padding:.5rem .65rem;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th{background:var(--surface2);color:var(--navy);white-space:nowrap}
+html[data-theme="dark"] th{color:#cfe6ef}
+tr:last-child td{border-bottom:0}
+td.c,th.c{text-align:center}
+.empty{display:none;text-align:center;padding:2.2rem 1rem;color:var(--muted);background:var(--surface);
+  border:1.5px dashed var(--border);border-radius:var(--radius);margin:1rem 0}
+.empty.show{display:block}
+.memory{background:linear-gradient(120deg,var(--teal-soft),var(--amber-soft));border-radius:12px;padding:.75rem 1rem;margin:.8rem 0}
+.memory b{color:var(--teal)}
+
+/* ---------- flashcards ---------- */
+.fc-wrap{max-width:680px;margin:0 auto}
+.fc-scene{perspective:1200px;height:320px;margin:1rem 0}
+.fc-card{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d;cursor:pointer}
+.fc-card.flipped{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;
+  padding:1.4rem;display:flex;flex-direction:column;box-shadow:var(--shadow);overflow-y:auto}
+.fc-front{background:linear-gradient(140deg,var(--navy),#155263);color:#fff;align-items:center;justify-content:center;text-align:center}
+.fc-front .q{font-size:1.35rem;font-weight:800;line-height:1.5}
+.fc-front .hint{color:#bcd6e6;font-size:.85rem;margin-top:.8rem}
+.fc-back{background:var(--surface);border:1.5px solid var(--teal);transform:rotateY(180deg);justify-content:center}
+.fc-back .a{font-size:1.08rem}
+.fc-cat{align-self:flex-start;background:var(--amber-soft);color:var(--amber);font-weight:800;font-size:.78rem;
+  border-radius:8px;padding:.12rem .6rem;margin-bottom:.7rem}
+.fc-front .fc-cat{background:rgba(255,255,255,.16);color:#ffd98a;align-self:center}
+.progress{height:10px;background:var(--surface2);border:1px solid var(--border);border-radius:99px;overflow:hidden}
+.progress>i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),#35b6a0);width:0;transition:width .3s}
+.fc-controls{display:flex;gap:.55rem;flex-wrap:wrap;justify-content:center;margin:.8rem 0}
+.btn.know{background:var(--green)} .btn.dont{background:var(--red)}
+
+/* ---------- calculators / forms ---------- */
+.calc label{display:block;font-size:.88rem;font-weight:700;color:var(--muted);margin:.55rem 0 .2rem}
+.calc input,.calc select{width:100%;padding:.55rem .7rem;border:1.5px solid var(--border);border-radius:10px;
+  background:var(--surface);color:var(--ink);font-size:1rem;font-family:inherit}
+.calc input:focus,.calc select:focus{outline:2px solid var(--teal);outline-offset:1px}
+.result{background:var(--teal-soft);border-radius:12px;padding:.8rem 1rem;margin-top:.9rem;font-size:1.02rem;min-height:3rem}
+.result b{color:var(--teal);font-size:1.15em}
+.form2{display:grid;grid-template-columns:1fr 1fr;gap:.4rem .9rem}
+
+/* ---------- potentials ---------- */
+.pot-bar{height:9px;border-radius:99px;background:var(--surface2);min-width:90px;position:relative;overflow:hidden}
+.pot-bar>i{position:absolute;top:0;bottom:0;border-radius:99px}
+tr.pos td.ev{color:var(--red);font-weight:800} tr.neg td.ev{color:var(--teal);font-weight:800}
+.mini-btn{background:var(--surface2);border:1px solid var(--border);color:var(--ink);border-radius:8px;
+  padding:.22rem .55rem;font-size:.8rem;cursor:pointer;font-family:inherit;white-space:nowrap}
+.mini-btn:hover{border-color:var(--teal);color:var(--teal)}
+
+/* ---------- quiz ---------- */
+.quiz-head{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:.6rem 0}
+.q-meta{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.src-tag{background:var(--amber-soft);color:var(--amber);font-weight:800;font-size:.8rem;border-radius:8px;padding:.15rem .6rem}
+.type-tag{background:var(--teal-soft);color:var(--teal);font-weight:800;font-size:.8rem;border-radius:8px;padding:.15rem .6rem}
+.opt{display:flex;gap:.65rem;align-items:flex-start;width:100%;text-align:left;background:var(--surface);
+  border:1.5px solid var(--border);border-radius:12px;padding:.7rem .9rem;margin:.5rem 0;cursor:pointer;
+  font-family:inherit;font-size:1rem;color:var(--ink);line-height:1.55}
+.opt:hover{border-color:var(--teal)}
+.opt .letter{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:var(--surface2);
+  border:1.5px solid var(--border);display:grid;place-items:center;font-weight:800;font-size:.88rem}
+.opt.sel{border-color:var(--teal);background:var(--teal-soft)}
+.opt.sel .letter{background:var(--teal);color:#fff;border-color:var(--teal)}
+.opt.right{border-color:var(--green);background:var(--green-soft)}
+.opt.right .letter{background:var(--green);color:#fff;border-color:var(--green)}
+.opt.wrong{border-color:var(--red);background:var(--red-soft)}
+.opt.wrong .letter{background:var(--red);color:#fff;border-color:var(--red)}
+.opt .why{display:none;width:100%;font-size:.9rem;color:var(--muted);margin-top:.35rem}
+.opt.checked .why{display:block}
+.opt-body{flex:1;min-width:0}
+.verdict{border-radius:12px;padding:.8rem 1rem;margin:.8rem 0;font-weight:700;display:none}
+.verdict.ok{display:block;background:var(--green-soft);color:var(--green)}
+.verdict.no{display:block;background:var(--red-soft);color:var(--red)}
+.fill-row{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin:.55rem 0}
+.fill-row select{padding:.45rem .6rem;border:1.5px solid var(--border);border-radius:10px;background:var(--surface);
+  color:var(--ink);font-family:inherit;font-size:.98rem}
+.wrong-item{border:1px solid var(--border);border-left:5px solid var(--red);border-radius:12px;
+  padding:.8rem 1rem;margin:.6rem 0;background:var(--surface)}
+
+/* ---------- checklist / cheat ---------- */
+.chk{display:flex;gap:.65rem;align-items:flex-start;padding:.55rem .4rem;border-bottom:1px dashed var(--border);cursor:pointer}
+.chk:last-child{border-bottom:0}
+.chk input{width:20px;height:20px;margin-top:.15rem;accent-color:var(--teal);flex:0 0 auto}
+.chk.done span{text-decoration:line-through;color:var(--muted)}
+.cheat{background:var(--surface);border:2px solid var(--navy);border-radius:14px;padding:1.1rem 1.2rem}
+.cheat h3{text-align:center;color:var(--navy)}
+html[data-theme="dark"] .cheat h3{color:#9fd8de}
+.cheat-grid{display:grid;grid-template-columns:1fr 1fr;gap:.4rem 1.4rem;font-size:.92rem}
+.cheat-grid h4{margin:.7em 0 .25em;color:var(--teal)}
+.cheat-grid ul{margin:.2em 0;padding-left:1.2em}
+.trap{display:flex;gap:.8rem;background:var(--surface);border:1px solid var(--border);border-radius:14px;
+  padding:.9rem 1.05rem;margin:.65rem 0;box-shadow:var(--shadow)}
+.trap .n{flex:0 0 auto;width:32px;height:32px;border-radius:50%;background:var(--red-soft);color:var(--red);
+  display:grid;place-items:center;font-weight:900}
+.trap p{margin:.2em 0}
+footer{max-width:1180px;margin:0 auto;padding:1rem;color:var(--muted);font-size:.85rem;text-align:center}
+
+/* ---------- mobile bottom nav ---------- */
+nav.bottom{display:none}
+@media (max-width:900px){.grid.c4{grid-template-columns:repeat(2,1fr)}.grid.c3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  .grid.c2,.grid.c3{grid-template-columns:1fr}
+  .grid.c4{grid-template-columns:repeat(2,1fr)}
+  .form2{grid-template-columns:1fr}
+  .cheat-grid{grid-template-columns:1fr}
+  .hero h2{font-size:1.3rem}
+  .fc-scene{height:360px}
+  .brand p{display:none}
+  nav.bottom{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--surface);
+    border-top:1px solid var(--border);box-shadow:0 -4px 18px rgba(0,0,0,.12);
+    padding-bottom:env(safe-area-inset-bottom)}
+  nav.bottom button{flex:1;background:none;border:0;padding:.5rem 0 .42rem;color:var(--muted);
+    font-size:.72rem;font-weight:700;cursor:pointer;font-family:inherit;display:flex;flex-direction:column;
+    align-items:center;gap:2px}
+  nav.bottom button svg{width:21px;height:21px}
+  nav.bottom button.active{color:var(--teal)}
+  main{padding:.9rem .8rem 2.2rem}
+}
+@media print{
+  header.top,nav.bottom,footer,.no-print{display:none!important}
+  body{background:#fff;padding:0}
+  main{padding:0;max-width:none}
+  section.page{display:none!important}
+  section.page#printArea{display:block!important}
+  .cheat{border:1.5px solid #333;box-shadow:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd98a" stroke-width="1.8" stroke-linecap="round">
+          <path d="M9 3h6M10 3v6.2L4.6 18a2 2 0 0 0 1.8 3h11.2a2 2 0 0 0 1.8-3L14 9.2V3"/>
+          <path d="M7.5 15h9" stroke="#7fd4dc"/><circle cx="11" cy="17.6" r=".6" fill="#7fd4dc"/><circle cx="13.6" cy="18.8" r=".6" fill="#7fd4dc"/>
+        </svg>
+      </div>
+      <div>
+        <h1>氧化還原期末複習</h1>
+        <p>選修化學 1-1～1-4｜氧化數・滴定・電化電池・電解電鍍</p>
+      </div>
+    </div>
+    <div class="top-tools">
+      <span class="countdown" id="countdown">期末考倒數計算中…</span>
+      <button class="icon-btn" id="fontBtn" title="切換字體大小">字體 A</button>
+      <button class="icon-btn" id="themeBtn" title="切換深色模式">深色</button>
+    </div>
+  </div>
+  <nav class="main" id="mainNav" aria-label="主要導覽"></nav>
+</header>
+
+<main>
+<!-- ================= 首頁 ================= -->
+<section class="page active" id="sec-home">
+  <div class="hero">
+    <h2>後天期末考，今晚先把「電子往哪跑」搞懂</h2>
+    <p>這一章全部只在講一件事：<b>電子從誰身上跑到誰身上</b>。氧化數是記帳、平衡是對帳、滴定是算帳、電池是讓電子繞外線路做功、電解是花電把帳倒回去。抓住這條主線，四節就串起來了。</p>
+    <div class="cta">
+      <button class="btn amber" data-go="quiz">先做標記題（<span class="quizCount">–</span> 題）</button>
+      <button class="btn ghost light" data-go="notes">看章節重點</button>
+      <button class="btn ghost light" data-go="cards">閃卡快速記</button>
+    </div>
+  </div>
+
+  <div class="grid c4">
+    <div class="card stat"><div class="num" id="statNotes">–</div><div class="lbl">重點單元（筆記）</div></div>
+    <div class="card stat"><div class="num" id="statCards">–</div><div class="lbl">閃卡</div></div>
+    <div class="card stat"><div class="num"><span class="quizCount">–</span></div><div class="lbl">鉛筆／藍筆標記題</div></div>
+    <div class="card stat"><div class="num" id="statPot">–</div><div class="lbl">標準還原電位</div></div>
+  </div>
+
+  <h2 style="margin-top:1.6rem">重點地圖</h2>
+  <p class="muted" style="margin-top:-.3rem">點任一張卡直接跳到該節筆記。建議順序：1-1 記帳規則 → 平衡 → 滴定計算 → 電池與電位 → 商用電池背表 → 電解判斷。</p>
+  <div class="grid c3" id="chapMap"></div>
+
+  <div class="grid c2">
+    <div class="card">
+      <h3>我的進度</h3>
+      <p class="small muted" id="progSummary">讀取中…</p>
+      <div class="kbd-row">
+        <button class="btn small ghost" data-go="sprint">看兩天衝刺計畫</button>
+        <button class="btn small ghost" data-go="traps">先看易錯陷阱</button>
+      </div>
+    </div>
+    <div class="card">
+      <h3>一條主線記全章</h3>
+      <div class="eq center">失電子 → 氧化數↑ → 被氧化 → 是<b>還原劑</b> → 在<b>陽極</b>發生</div>
+      <div class="eq center">得電子 → 氧化數↓ → 被還原 → 是<b>氧化劑</b> → 在<b>陰極</b>發生</div>
+      <p class="small muted">陽極永遠氧化、陰極永遠還原（電池和電解都一樣）；會變的只有正負極——這是本章最大的陷阱，詳見「易錯陷阱」第 1 條。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 筆記 ================= -->
+<section class="page" id="sec-notes">
+  <h2>章節筆記</h2>
+  <p class="muted">依課本 1-1～1-4 整理，含你螢光筆與手寫標的重點。可用關鍵字搜尋（例如「鹽橋」「過錳酸鉀」「法拉第」），命中的單元會自動展開並標亮。</p>
+  <div class="toolbar">
+    <div class="searchbox">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="noteSearch" type="search" placeholder="搜尋筆記關鍵字…" aria-label="搜尋筆記">
+    </div>
+    <button class="btn small ghost" id="expandAll">全部展開</button>
+    <button class="btn small ghost" id="collapseAll">全部收起</button>
+  </div>
+  <div class="empty" id="noteEmpty">
+    <h3>找不到符合的內容</h3>
+    <p>換個關鍵字試試，例如「氧化數」「電位」「電鍍」「滴定」。</p>
+    <button class="btn small" id="clearSearch">清除搜尋</button>
+  </div>
+  <div id="notesRoot">
+  <details class="note-block" id="n11" open>
+    <summary><span class="tag">1-1.1</span>氧化數：定義與判斷通則<span class="chev">›</span></summary>
+    <div class="note-body">
+      <p><b>氧化數</b>是「假想記帳」：把鍵結電子<b>全部</b>分配給電負度較大的原子後，該原子帶的假想電荷。得到電子→氧化數為負；失去電子→氧化數為正。它不一定是真實電荷（離子鍵才是真實電荷，共價鍵只是假想分配）。</p>
+      <div class="callout teal"><p>寫法：氧化數正負號寫在數字<b>前面</b>（+2、−1）；價數寫在後面（Fe<sup>2+</sup> 的價數是 2+，氧化數是 +2）。電負度大小：F 最大（4.0），往週期表右上方增加。</p></div>
+      <h4>總和規則（先用這三條）</h4>
+      <ul>
+        <li>元素狀態原子：氧化數 = <b>0</b>（O<sub>2</sub>、Fe、Cl<sub>2</sub>…）。</li>
+        <li>單原子離子：氧化數 = 電荷數（Na<sup>+</sup> 為 +1、S<sup>2−</sup> 為 −2）。</li>
+        <li>多原子離子：各原子氧化數總和 = 離子電荷（PO<sub>4</sub><sup>3−</sup> 總和 −3）；中性化合物總和 = <b>0</b>。</li>
+      </ul>
+      <h4>判斷優先度（由先到後，背這個順序）</h4>
+      <div class="tblwrap"><table>
+        <tr><th>順序</th><th>原子</th><th>氧化數</th><th>例子／備註</th></tr>
+        <tr><td class="c">1</td><td>氟 F</td><td class="c"><b>−1</b>（必為）</td><td>NaF；電負度最大，永遠搶到電子</td></tr>
+        <tr><td class="c">2</td><td>鹼金屬（1A）</td><td class="c"><b>+1</b></td><td>NaCl 中 Na 為 +1</td></tr>
+        <tr><td class="c">3</td><td>鹼土金屬（2A）</td><td class="c"><b>+2</b></td><td>CaCl<sub>2</sub> 中 Ca 為 +2</td></tr>
+        <tr><td class="c">4</td><td>鋁 Al</td><td class="c"><b>+3</b></td><td>Al<sub>2</sub>O<sub>3</sub> 中 Al 為 +3</td></tr>
+        <tr><td class="c">5</td><td>氫 H</td><td class="c">非金屬化合物 <b>+1</b>；金屬氫化物 <b>−1</b></td><td>NH<sub>3</sub> 中 +1；NaH 中 −1（H 電負度大於金屬）</td></tr>
+        <tr><td class="c">6</td><td>氧 O</td><td class="c">一般 <b>−2</b>；過氧化物 <b>−1</b>；超氧化物平均 <b>−1/2</b>；氟化物 <b>+1／+2</b></td><td>CO<sub>2</sub>、H<sub>2</sub>SO<sub>4</sub>、NaOH 中 −2；H<sub>2</sub>O<sub>2</sub> 中 −1；KO<sub>2</sub> 中 −1/2；O<sub>2</sub>F<sub>2</sub> 中 +1、OF<sub>2</sub> 中 +2（F 電負度僅勝 O）</td></tr>
+      </table></div>
+      <div class="memory"><b>記憶法：</b>「氟一、鹼一、土二、鋁三、氫正一（遇金屬負一）、氧負二（過氧負一、超氧負二分之一、遇氟轉正）」——剩下的未知原子用總和規則解。</div>
+      <h4>各族氧化數範圍（判斷能不能當氧化／還原劑的關鍵）</h4>
+      <div class="tblwrap"><table>
+        <tr><th>族</th><th>價電子數</th><th>氧化數範圍</th><th>備註</th></tr>
+        <tr><td>14（4A）</td><td class="c">4</td><td class="c">+4 ～ −4</td><td>最高 = 族數 −10？口訣：最高 +（價電子數），最低 −（8−價電子數）</td></tr>
+        <tr><td>15（5A）</td><td class="c">5</td><td class="c">+5 ～ −3</td><td>N：NH<sub>3</sub> 中 −3（最低）、NO<sub>3</sub><sup>−</sup> 中 +5（最高）</td></tr>
+        <tr><td>16（6A）</td><td class="c">6</td><td class="c">+6 ～ −2</td><td>O 例外：只有 −2、−1、−1/2、0（HOF）、+1、+2，沒有 +6</td></tr>
+        <tr><td>17（7A）</td><td class="c">7</td><td class="c">+7 ～ −1</td><td>F 例外：永遠 −1</td></tr>
+      </table></div>
+      <h4>過渡金屬：氧化數多變（常考這幾個）</h4>
+      <ul>
+        <li><b>Mn</b>：+7 MnO<sub>4</sub><sup>−</sup>（紫）→ +6 MnO<sub>4</sub><sup>2−</sup>（墨綠，強鹼性）→ +4 MnO<sub>2</sub>（褐黑）→ +2 Mn<sup>2+</sup>（極淡粉紅，近無色）。</li>
+        <li><b>Cr</b>：+6 Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>（橙）／CrO<sub>4</sub><sup>2−</sup>（黃）→ +3 Cr<sup>3+</sup>（綠）。</li>
+        <li><b>Fe</b>：+2 Fe<sup>2+</sup>（淡綠，亞鐵）→ +3 Fe<sup>3+</sup>（黃褐）；<b>Cu</b>：+1 CuCl、+2 CuSO<sub>4</sub>（藍）；<b>Zn</b>：只有 +2；Sc 只有 +3。</li>
+      </ul>
+      <div class="callout"><p>你手寫的重點：<b>氧化數最大值 → 只能當氧化劑</b>（不能再失電子）；<b>氧化數最小值 → 只能當還原劑</b>（不能再得電子）。中間值兩者皆可（如 H<sub>2</sub>O<sub>2</sub> 的 O 為 −1）。</p></div>
+    </div>
+  </details>
+
+  <details class="note-block" id="n11b">
+    <summary><span class="tag">1-1.1</span>個別氧化數與平均氧化數<span class="chev">›</span></summary>
+    <div class="note-body">
+      <p>同一化合物中同種原子氧化數不一定相同。<b>個別氧化數</b>逐顆算（必為整數）；<b>平均氧化數</b>是平均值（未必整數），可直接由分子式用總和規則求。</p>
+      <h4>例：丙酮 C<sub>3</sub>H<sub>6</sub>O 的三個碳</h4>
+      <ul>
+        <li>兩端 CH<sub>3</sub> 的碳：C–C 鍵電子平分（同種原子不影響），三條 C–H 鍵電子全歸碳（C 電負度大於 H）→ 個別氧化數 <b>−3</b>。</li>
+        <li>中間羰基碳：兩條 C–C 平分得 2 顆，C=O 雙鍵電子全歸氧 → 個別氧化數 <b>+2</b>。</li>
+        <li>平均：(−3+2−3)/3 = <b>−4/3</b>；或分子式：3x + 6(+1) + (−2) = 0 → x = −4/3。</li>
+      </ul>
+      <div class="memory"><b>判斷原則：</b>鍵結電子給電負度大者；同種原子間平分、不影響氧化數。平均氧化數出現分數是正常的（KO<sub>2</sub> 的 O 為 −1/2、S<sub>2</sub>O<sub>3</sub><sup>2−</sup> 的 S 平均 +2）。</div>
+    </div>
+  </details>
+
+  <details class="note-block" id="n12">
+    <summary><span class="tag">1-1.2</span>氧化與還原、自身氧化還原<span class="chev">›</span></summary>
+    <div class="note-body">
+      <div class="tblwrap"><table>
+        <tr><th></th><th>氧化</th><th>還原</th></tr>
+        <tr><td>電子</td><td>失去電子</td><td>獲得電子</td></tr>
+        <tr><td>氧化數</td><td>上升</td><td>下降</td></tr>
+        <tr><td>角色</td><td>本身被氧化，是<b>還原劑</b></td><td>本身被還原，是<b>氧化劑</b></td></tr>
+      </table></div>
+      <div class="eq center">Zn(s) + Cu<sup>2+</sup>(aq) → Zn<sup>2+</sup>(aq) + Cu(s)：Zn 0→+2 被氧化（還原劑）；Cu<sup>2+</sup> +2→0 被還原（氧化劑）</div>
+      <ul>
+        <li>氧化與還原<b>必同時發生</b>，得失電子數相同，無法單獨進行。</li>
+        <li>有元素（氧化數 0）參與的反應，大多是氧化還原反應。</li>
+      </ul>
+      <h4>自身氧化還原反應（歧化）</h4>
+      <p>同一物質中，<b>同種原子</b>一部分被氧化、另一部分被還原。</p>
+      <div class="eq">2H<sub>2</sub>O<sub>2</sub> → 2H<sub>2</sub>O + O<sub>2</sub>（O：−1 → −2 與 0）</div>
+      <div class="eq">3I<sub>2</sub> + 6OH<sup>−</sup> → 5I<sup>−</sup> + IO<sub>3</sub><sup>−</sup> + 3H<sub>2</sub>O（I：0 → −1 與 +5）</div>
+      <div class="callout red"><p><b>陷阱：</b>自身氧化還原的<b>逆反應不算</b>自身氧化還原。例如 5I<sup>−</sup> + IO<sub>3</sub><sup>−</sup> + 3H<sub>2</sub>O → 3I<sub>2</sub> + 6OH<sup>−</sup> 是兩種不同物質反應，不是歧化。</p></div>
+    </div>
+  </details>
+
+  <details class="note-block" id="n13">
+    <summary><span class="tag">1-1.2</span>氧化劑與還原劑的判斷<span class="chev">›</span></summary>
+    <div class="note-body">
+      <div class="tblwrap"><table>
+        <tr><th></th><th>氧化劑</th><th>還原劑</th></tr>
+        <tr><td>用途</td><td>氧化其他物質</td><td>還原其他物質</td></tr>
+        <tr><td>自身</td><td>得電子、氧化數下降、被還原</td><td>失電子、氧化數上升、被氧化</td></tr>
+        <tr><td>限制</td><td>原子氧化數<b>不可在最小值</b></td><td>原子氧化數<b>不可在最大值</b></td></tr>
+        <tr><td>例</td><td>NH<sub>3</sub> 中 N 為 −3（最小）→ 不可當氧化劑</td><td>NO<sub>3</sub><sup>−</sup> 中 N 為 +5（最大）→ 不可當還原劑</td></tr>
+      </table></div>
+      <h4>解題流程（課本「立即動手 3／練習 3」型）</h4>
+      <ol>
+        <li>先算關鍵原子的氧化數變化方向：上升 = 被氧化 = 需要外加<b>氧化劑</b>；下降 = 需要外加<b>還原劑</b>。</li>
+        <li>例：Cl<sup>−</sup> → Cl<sub>2</sub>（−1→0 上升）、Sn<sup>2+</sup> → Sn<sup>4+</sup>（+2→+4 上升）都要額外加氧化劑；MnO<sub>4</sub><sup>−</sup> → Mn<sup>2+</sup>、Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> → Cr<sup>3+</sup> 是下降，本身就是氧化劑。</li>
+        <li>「無法作為還原劑」= 關鍵原子已在最大值：KMnO<sub>4</sub>（Mn +7）、K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>（Cr +6）、HNO<sub>3</sub>（N +5）皆是；H<sub>2</sub>O<sub>2</sub>（O −1）、H<sub>2</sub>S（S −2）可以當還原劑。</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="note-block" id="n14">
+    <summary><span class="tag">1-1.3</span>氧化劑／還原劑強度與金屬活性序<span class="chev">›</span></summary>
+    <div class="note-body">
+      <p>Zn 能把 Cu<sup>2+</sup> 還原成 Cu，Cu 卻不能把 Zn<sup>2+</sup> 還原成 Zn → 還原力 Zn &gt; Cu、氧化力 Cu<sup>2+</sup> &gt; Zn<sup>2+</sup>。</p>
+      <div class="callout teal"><p><b>自發性趨勢：強氧化劑 + 強還原劑 → 弱氧化劑 + 弱還原劑。</b>反應往「變弱」的方向走；反方向非自發、需外加能量。</p></div>
+      <h4>金屬活性序（還原力由強到弱，必背）</h4>
+      <div class="eq center">Li Rb K Cs Ba Sr Ca Na Mg Al Mn Zn Cr Fe Co Ni Sn Pb <b>H</b> Cu Hg Ag Pt Au</div>
+      <div class="tblwrap"><table>
+        <tr><th>性質</th><th>範圍</th></tr>
+        <tr><td>與冷水反應</td><td>Li～Na（K、Na 等劇烈產生 H<sub>2</sub>）</td></tr>
+        <tr><td>與熱水反應</td><td>Mg（及更活潑者）</td></tr>
+        <tr><td>與高溫水蒸氣反應</td><td>Al～Fe（及更活潑者）</td></tr>
+        <tr><td>與稀鹽酸／稀硫酸反應產生 H<sub>2</sub></td><td>H 之前的金屬（Pb 反應慢、生成難溶 PbSO<sub>4</sub>／PbCl<sub>2</sub> 會停）</td></tr>
+        <tr><td>H 之後（Cu、Hg、Ag）</td><td>不溶於稀酸，溶於含氧酸（硝酸、濃硫酸）</td></tr>
+        <tr><td>Pt、Au</td><td>只溶於王水（濃 HCl : 濃 HNO<sub>3</sub> = 3 : 1）</td></tr>
+        <tr><td>自然界存在</td><td>活潑者以化合物存在；Cu、Hg、Ag 可為化合物或元素態；Pt、Au 為元素態</td></tr>
+      </table></div>
+      <h4>共軛關係（氧化還原偶）</h4>
+      <p>Zn + Cu<sup>2+</sup> → Zn<sup>2+</sup> + Cu 中：Zn<sup>2+</sup> 是 Zn 的<b>共軛氧化劑</b>、Zn 是 Zn<sup>2+</sup> 的<b>共軛還原劑</b>；Cu 是 Cu<sup>2+</sup> 的共軛還原劑、Cu<sup>2+</sup> 是 Cu 的共軛氧化劑。</p>
+      <div class="memory"><b>規律：</b>還原劑越強，它的共軛氧化劑就越弱（Zn 很強 → Zn<sup>2+</sup> 很弱）。這就是電位表「左上強氧化、右下強還原」的由來。</div>
+    </div>
+  </details>
+  <details class="note-block" id="n15">
+    <summary><span class="tag">1-1.4</span>反應式平衡：常見氧化劑／還原劑得失電子表<span class="chev">›</span></summary>
+    <div class="note-body">
+      <p>平衡三原則：<b>①得失電子數相等 ②電荷守恆 ③原子守恆</b>。下兩張表是整章計算的「電子數字典」，滴定、平衡都靠它——優先背熟。</p>
+      <h4>常見氧化劑（得電子）</h4>
+      <div class="tblwrap"><table>
+        <tr><th>氧化劑</th><th>還原半反應</th><th>得 e<sup>−</sup></th><th>顏色變化</th></tr>
+        <tr><td>KMnO<sub>4</sub>（酸性）</td><td>MnO<sub>4</sub><sup>−</sup> + 8H<sup>+</sup> + 5e<sup>−</sup> → Mn<sup>2+</sup> + 4H<sub>2</sub>O</td><td class="c"><b>5</b></td><td>紫 → 極淡粉紅（近無色）</td></tr>
+        <tr><td>KMnO<sub>4</sub>（中性）</td><td>MnO<sub>4</sub><sup>−</sup> + 2H<sub>2</sub>O + 3e<sup>−</sup> → MnO<sub>2</sub> + 4OH<sup>−</sup></td><td class="c"><b>3</b></td><td>紫 → 褐色沉澱</td></tr>
+        <tr><td>KMnO<sub>4</sub>（鹼性）</td><td>MnO<sub>4</sub><sup>−</sup> + e<sup>−</sup> → MnO<sub>4</sub><sup>2−</sup></td><td class="c"><b>1</b></td><td>紫 → 墨綠</td></tr>
+        <tr><td>K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>（酸性）</td><td>Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14H<sup>+</sup> + 6e<sup>−</sup> → 2Cr<sup>3+</sup> + 7H<sub>2</sub>O</td><td class="c"><b>6</b></td><td>橙 → 綠</td></tr>
+        <tr><td>H<sub>2</sub>O<sub>2</sub>（當氧化劑）</td><td>H<sub>2</sub>O<sub>2</sub> + 2H<sup>+</sup> + 2e<sup>−</sup> → 2H<sub>2</sub>O</td><td class="c"><b>2</b></td><td>O：−1 → −2</td></tr>
+        <tr><td>X<sub>2</sub>（鹵素）</td><td>X<sub>2</sub> + 2e<sup>−</sup> → 2X<sup>−</sup></td><td class="c"><b>2</b></td><td>I<sub>2</sub> 褐、Br<sub>2</sub> 橙紅、Cl<sub>2</sub> 黃綠</td></tr>
+        <tr><td>HNO<sub>3</sub>（濃）</td><td>HNO<sub>3</sub> + H<sup>+</sup> + e<sup>−</sup> → NO<sub>2</sub> + H<sub>2</sub>O</td><td class="c"><b>1</b></td><td>NO<sub>2</sub> 紅棕色氣體</td></tr>
+        <tr><td>HNO<sub>3</sub>（稀）</td><td>HNO<sub>3</sub> + 3H<sup>+</sup> + 3e<sup>−</sup> → NO + 2H<sub>2</sub>O</td><td class="c"><b>3</b></td><td>NO 無色（遇空氣變 NO<sub>2</sub>）</td></tr>
+        <tr><td>H<sub>2</sub>SO<sub>4</sub>（濃）</td><td>H<sub>2</sub>SO<sub>4</sub> + 2H<sup>+</sup> + 2e<sup>−</sup> → SO<sub>2</sub> + 2H<sub>2</sub>O</td><td class="c"><b>2</b></td><td>S：+6 → +4</td></tr>
+      </table></div>
+      <h4>常見還原劑（失電子）</h4>
+      <div class="tblwrap"><table>
+        <tr><th>還原劑</th><th>氧化半反應</th><th>失 e<sup>−</sup></th><th>備註</th></tr>
+        <tr><td>H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>／C<sub>2</sub>O<sub>4</sub><sup>2−</sup></td><td>C<sub>2</sub>O<sub>4</sub><sup>2−</sup> → 2CO<sub>2</sub> + 2e<sup>−</sup></td><td class="c"><b>2</b></td><td>C：+3 → +4（每顆 C 失 1）</td></tr>
+        <tr><td>Fe<sup>2+</sup></td><td>Fe<sup>2+</sup> → Fe<sup>3+</sup> + e<sup>−</sup></td><td class="c"><b>1</b></td><td>淡綠 → 黃褐</td></tr>
+        <tr><td>Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>（遇 I<sub>2</sub>）</td><td>S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → ½S<sub>4</sub>O<sub>6</sub><sup>2−</sup> + e<sup>−</sup></td><td class="c"><b>1</b></td><td>四硫磺酸根；碘滴定用這個</td></tr>
+        <tr><td>Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>（遇 Cl<sub>2</sub>）</td><td>S<sub>2</sub>O<sub>3</sub><sup>2−</sup> + 5H<sub>2</sub>O → 2SO<sub>4</sub><sup>2−</sup> + 10H<sup>+</sup> + 8e<sup>−</sup></td><td class="c"><b>8</b></td><td>強氧化劑把它氧化到底</td></tr>
+        <tr><td>H<sub>2</sub>O<sub>2</sub>（當還原劑）</td><td>H<sub>2</sub>O<sub>2</sub> → O<sub>2</sub> + 2H<sup>+</sup> + 2e<sup>−</sup></td><td class="c"><b>2</b></td><td>O：−1 → 0，冒氧氣泡</td></tr>
+        <tr><td>X<sup>−</sup>（鹵離子）</td><td>X<sup>−</sup> → ½X<sub>2</sub> + e<sup>−</sup></td><td class="c"><b>1</b>（2X<sup>−</sup> 失 2）</td><td>還原力 I<sup>−</sup> &gt; Br<sup>−</sup> &gt; Cl<sup>−</sup> &gt; F<sup>−</sup></td></tr>
+        <tr><td>Sn<sup>2+</sup></td><td>Sn<sup>2+</sup> → Sn<sup>4+</sup> + 2e<sup>−</sup></td><td class="c"><b>2</b></td><td>直接碘滴定例</td></tr>
+        <tr><td>SO<sub>3</sub><sup>2−</sup></td><td>SO<sub>3</sub><sup>2−</sup> + H<sub>2</sub>O → SO<sub>4</sub><sup>2−</sup> + 2H<sup>+</sup> + 2e<sup>−</sup></td><td class="c"><b>2</b></td><td>S：+4 → +6</td></tr>
+      </table></div>
+      <div class="memory"><b>最常考三個電子數：</b>酸性 MnO<sub>4</sub><sup>−</sup> 得 <b>5</b>、Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> 得 <b>6</b>、S<sub>2</sub>O<sub>3</sub><sup>2−</sup>（碘滴定）失 <b>1</b>。環境不同電子數不同（MnO<sub>4</sub><sup>−</sup> 酸 5／中 3／鹼 1）是經典陷阱。</div>
+    </div>
+  </details>
+
+  <details class="note-block" id="n16">
+    <summary><span class="tag">1-1.4</span>平衡方法：氧化數法 vs 半反應法<span class="chev">›</span></summary>
+    <div class="note-body">
+      <p>同一例題走兩遍：酸性溶液中 Fe<sup>2+</sup> + MnO<sub>4</sub><sup>−</sup> → Fe<sup>3+</sup> + Mn<sup>2+</sup>。</p>
+      <h4>氧化數法（快，適合選擇題）</h4>
+      <ol>
+        <li>找氧化劑、還原劑與產物。</li>
+        <li>算得失電子並使其相等：Mn +7→+2 得 5e<sup>−</sup>；Fe +2→+3 失 1e<sup>−</sup> → 取 <b>5 個 Fe<sup>2+</sup></b>。</li>
+        <li>依環境平衡電荷：酸性加 H<sup>+</sup>、鹼性加 OH<sup>−</sup>。左電荷 5(+2)+(−1)=+9，右 5(+3)+(+2)=+17 → 左邊加 <b>8H<sup>+</sup></b>。</li>
+        <li>用 H<sub>2</sub>O 平衡 H、O：右邊加 <b>4H<sub>2</sub>O</b>。</li>
+      </ol>
+      <h4>半反應法（穩，適合非選與電解／電池半反應）</h4>
+      <ol>
+        <li>分開寫氧化半反應（Fe<sup>2+</sup> → Fe<sup>3+</sup> + e<sup>−</sup>）與還原半反應（MnO<sub>4</sub><sup>−</sup> + 5e<sup>−</sup> → Mn<sup>2+</sup>）。</li>
+        <li>各自用 H<sup>+</sup>／OH<sup>−</sup> 平衡電荷、H<sub>2</sub>O 平衡原子：MnO<sub>4</sub><sup>−</sup> + 8H<sup>+</sup> + 5e<sup>−</sup> → Mn<sup>2+</sup> + 4H<sub>2</sub>O。</li>
+        <li>調整係數使電子消去（氧化式 ×5、還原式 ×1）後相加。</li>
+      </ol>
+      <div class="eq center"><b>5Fe<sup>2+</sup> + MnO<sub>4</sub><sup>−</sup> + 8H<sup>+</sup> → 5Fe<sup>3+</sup> + Mn<sup>2+</sup> + 4H<sub>2</sub>O</b></div>
+      <div class="callout"><p>檢查三件事：原子數、電荷、電子是否消去。鹼性環境若先用酸性法平衡，最後兩邊同加 OH<sup>−</sup> 把 H<sup>+</sup> 換成 H<sub>2</sub>O 再化簡也可以。</p></div>
+    </div>
+  </details>
+
+  <details class="note-block" id="n21">
+    <summary><span class="tag">1-2</span>氧化還原滴定：原理與過錳酸鉀滴定<span class="chev">›</span></summary>
+    <div class="note-body">
+      <p>用已知濃度的氧化劑（或還原劑）逐滴加入未知濃度的還原劑（或氧化劑），到恰好完全反應（當量點）為止。核心只有一句：<b>氧化劑得到的電子莫耳數 = 還原劑失去的電子莫耳數</b>。</p>
+      <div class="eq center"><b>C<sub>M,氧化劑</sub> × V<sub>氧化劑</sub> × a = C<sub>M,還原劑</sub> × V<sub>還原劑</sub> × b</b></div>
+      <p class="small muted">a = 一個氧化劑分子／離子轉移的電子數；b = 一個還原劑轉移的電子數（查上一節的表）。C×V 就是莫耳數，單位用 mL 也可以（兩邊同單位約掉）。</p>
+      <h4>指示劑</h4>
+      <ul>
+        <li>反應前後顏色變化明顯 → 用<b>自身當指示劑</b>。經典：MnO<sub>4</sub><sup>−</sup> 深紫 → Mn<sup>2+</sup> 極淡粉紅（近無色）。滴定初期滴入的紫色迅速消失；還原劑耗盡後再多一滴，溶液由無色變<b>淡粉紅色且不褪</b>，即終點（約等於當量點）。</li>
+        <li>無明顯顏色變化 → 另加指示劑。碘滴定用<b>澱粉液</b>：遇 I<sub>2</sub>／I<sub>3</sub><sup>−</sup> 呈藍色。</li>
+      </ul>
+      <div class="memory"><b>計算口訣：</b>先查電子數 a、b，再套 C V a = C V b。例：酸性 KMnO<sub>4</sub>（a=5）滴 Fe<sup>2+</sup>（b=1），莫耳比 MnO<sub>4</sub><sup>−</sup> : Fe<sup>2+</sup> = 1 : 5。</div>
+    </div>
+  </details>
+
+  <details class="note-block" id="n22">
+    <summary><span class="tag">1-2</span>碘滴定：直接 vs 間接（必考比較）<span class="chev">›</span></summary>
+    <div class="note-body">
+      <p>前提：I<sub>2</sub> 是紫黑色固體、難溶於水，先溶於 KI 形成 I<sub>3</sub><sup>−</sup>（褐色）再反應：KI + I<sub>2</sub> → K<sup>+</sup> + I<sub>3</sub><sup>−</sup>。實際氧化劑是 I<sub>2</sub>／I<sub>3</sub><sup>−</sup>，得 2e<sup>−</sup>。</p>
+      <div class="tblwrap"><table>
+        <tr><th></th><th>直接碘滴定</th><th>間接碘滴定</th></tr>
+        <tr><td>適用</td><td>待測<b>還原劑</b>濃度未知</td><td>待測<b>氧化劑</b>濃度未知</td></tr>
+        <tr><td>例子</td><td>測 Sn<sup>2+</sup>（I<sub>2</sub> 當氧化劑）</td><td>測 H<sub>2</sub>O<sub>2</sub>（I<sup>−</sup> 當還原劑）</td></tr>
+        <tr><td>滴定管</td><td>I<sub>3</sub><sup>−</sup>（已知濃度）</td><td>S<sub>2</sub>O<sub>3</sub><sup>2−</sup>（已知濃度）</td></tr>
+        <tr><td>錐形瓶</td><td>待測還原劑 + 澱粉液</td><td>待測氧化劑 + <b>過量 I<sup>−</sup></b> + 澱粉液（先呈藍色）</td></tr>
+        <tr><td>反應</td><td>I<sub>3</sub><sup>−</sup> + Sn<sup>2+</sup> → 3I<sup>−</sup> + Sn<sup>4+</sup></td><td>① H<sub>2</sub>O<sub>2</sub> + 3I<sup>−</sup> + 2H<sup>+</sup> → I<sub>3</sub><sup>−</sup> + 2H<sub>2</sub>O<br>② I<sub>3</sub><sup>−</sup> + 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → 3I<sup>−</sup> + S<sub>4</sub>O<sub>6</sub><sup>2−</sup></td></tr>
+        <tr><td>終點顏色</td><td>無色 → <b>藍色</b>（多一滴 I<sub>3</sub><sup>−</sup> 沒被消耗）</td><td>藍色 → <b>無色</b>（I<sub>3</sub><sup>−</sup> 恰好耗盡）</td></tr>
+        <tr><td>電子帳</td><td>Δn<sub>I<sub>3</sub><sup>−</sup></sub> × 2 = Δn<sub>Sn<sup>2+</sup></sub> × 2</td><td>Δn<sub>H<sub>2</sub>O<sub>2</sub></sub> × 2 = Δn<sub>I<sub>3</sub><sup>−</sup></sub> × 2 = Δn<sub>S<sub>2</sub>O<sub>3</sub><sup>2−</sup></sub> × 1</td></tr>
+      </table></div>
+      <div class="callout teal"><p><b>間接法邏輯：</b>I<sup>−</sup> 先把電子給待測氧化劑、自己變 I<sub>3</sub><sup>−</sup>；再用 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> 把等量電子還給 I<sub>3</sub><sup>−</sup> 變回 I<sup>−</sup>。所以「待測氧化劑得的電子 = 硫代硫酸根失的電子」，中間的碘只是傳話筒。</p></div>
+      <ul>
+        <li>還原劑未知時，其實用 MnO<sub>4</sub><sup>−</sup> 滴定更簡便（自身指示劑），所以<b>直接碘滴定較少用</b>。</li>
+        <li>氧化劑未知時，較難找到顏色變化明顯的還原劑，所以<b>間接碘滴定應用較廣</b>。</li>
+      </ul>
+    </div>
+  </details>
+  <details class="note-block" id="n31">
+    <summary><span class="tag">1-3.1</span>電化電池：原理與鋅銅電池（丹尼爾電池）<span class="chev">›</span></summary>
+    <div class="note-body">
+      <div class="tblwrap"><table>
+        <tr><th></th><th>化學電池（電化電池）</th><th>電解槽</th></tr>
+        <tr><td>反應</td><td><b>自發性</b>氧化還原</td><td><b>非自發性</b>氧化還原</td></tr>
+        <tr><td>能量</td><td>化學能 → 電能</td><td>電能 → 化學能</td></tr>
+      </table></div>
+      <p>鋅片直接泡硫酸銅：Zn + Cu<sup>2+</sup> → Zn<sup>2+</sup> + Cu 能量以<b>熱</b>釋放，電子在接觸面直接傳遞；把氧化劑與還原劑<b>分隔</b>、用導線連接，電子被迫繞外線路，能量就以<b>電能</b>釋放——這就是化學電池。反應 ΔH &lt; 0。</p>
+      <h4>鋅銅電池全圖（背這張表）</h4>
+      <div class="tblwrap"><table>
+        <tr><th></th><th>鋅半電池</th><th>銅半電池</th></tr>
+        <tr><td>構造</td><td>鋅片浸硫酸鋅溶液（Zn | Zn<sup>2+</sup>）</td><td>銅片浸硫酸銅溶液（Cu<sup>2+</sup> | Cu）</td></tr>
+        <tr><td>半反應</td><td>Zn(s) → Zn<sup>2+</sup>(aq) + 2e<sup>−</sup>（氧化）</td><td>Cu<sup>2+</sup>(aq) + 2e<sup>−</sup> → Cu(s)（還原）</td></tr>
+        <tr><td>電極</td><td><b>陽極</b>、電子流出 → <b>負極</b>、活性電極</td><td><b>陰極</b>、電子流入 → <b>正極</b></td></tr>
+        <tr><td>現象</td><td>鋅片重量<b>漸減</b>（溶解）</td><td>銅片重量<b>漸增</b>（析出）；溶液藍色<b>漸淡</b></td></tr>
+      </table></div>
+      <ul>
+        <li><b>外電路（導線）：</b>電子由鋅（陽極）經導線流向銅（陰極）。電子<b>不</b>經過鹽橋、也不進溶液。</li>
+        <li><b>內電路（鹽橋）：</b>U 型管裝不與半電池反應的電解質（如 KNO<sub>3</sub>、NaNO<sub>3</sub>、KCl、NaCl）。<b>陽離子流向陰極、陰離子流向陽極</b>，溝通電路並保持兩邊電中性（Zn<sup>2+</sup> 漸增需陰離子中和；Cu<sup>2+</sup> 漸減需陽離子補充）。</li>
+        <li>鹽橋電解質必須是<b>電解質</b>且<b>不與兩邊溶液反應／沉澱</b>：乙醇（非電解質）不行；含 Ag<sup>+</sup> 的電池不能用 KCl（生成 AgCl 沉澱），要用 KNO<sub>3</sub>。</li>
+        <li>全反應：Zn(s) + Cu<sup>2+</sup>(aq) → Zn<sup>2+</sup>(aq) + Cu(s)，標準電壓 <b>1.10 V</b>；電池沒電 = 反應達平衡，電壓 = <b>0 V</b>。</li>
+        <li>電池表示法：<span class="f">Zn | Zn<sup>2+</sup> || Cu<sup>2+</sup> | Cu</span>（左氧化、右還原，| 是界面、|| 是鹽橋）；簡記 Zn/Cu<sup>2+</sup> 電池。</li>
+      </ul>
+      <div class="memory"><b>電極分類：</b>陽極 = 發生氧化；陰極 = 發生還原（永遠不變）。電池中陽極 = 負極、陰極 = 正極。活性電極參與反應（Zn、Cu 本身）；惰性電極只傳電子（石墨、Pt、Au）。</div>
+    </div>
+  </details>
+
+  <details class="note-block" id="n32">
+    <summary><span class="tag">1-3.2</span>半電池電位與標準還原電位<span class="chev">›</span></summary>
+    <div class="note-body">
+      <ul>
+        <li><b>還原電位</b>：物質得電子的傾向，越大越易被還原、氧化力越強（Cu<sup>2+</sup> + 2e<sup>−</sup> → Cu）。</li>
+        <li><b>氧化電位</b>：物質失電子的傾向，越大越易被氧化、還原力越強（Zn → Zn<sup>2+</sup> + 2e<sup>−</sup>）。同一偶的氧化電位 = −還原電位。</li>
+        <li>電位是<b>相對值</b>、無法單獨測量，會隨溫度、壓力、濃度改變。單位：伏特（V）。IUPAC 只定義還原電位。</li>
+      </ul>
+      <h4>標準狀態與標準氫電極（SHE）</h4>
+      <ul>
+        <li>電化學標準狀態：<b>25°C、離子濃度 1 M、氣體分壓 1 bar</b>。此時測得的還原電位稱<b>標準還原電位 E°</b>。</li>
+        <li>參考電極 = <b>標準氫電極</b>：鉑電極浸在 1 M H<sup>+</sup>、通入 1 bar H<sub>2</sub>，人為規定 2H<sup>+</sup> + 2e<sup>−</sup> → H<sub>2</sub>，E° = <b>0 V</b>。</li>
+        <li>與 SHE 組成電池測量：Zn 氧化電位 = <b>+0.76 V</b>（還原電位 −0.76 V）；Cu 氧化電位 = −0.34 V（還原電位 <b>+0.34 V</b>）。還原力 Zn &gt; H<sub>2</sub> &gt; Cu。</li>
+        <li>若改標準使 H<sup>+</sup> 還原電位變 x，所有電位同步 +x，但<b>電位差不變</b>。</li>
+      </ul>
+      <p>完整數值表在「電位表」分頁，可搜尋、排序，還能一鍵丟進 ΔE° 計算機。最常考：Ag<sup>+</sup> +0.80、Cu<sup>2+</sup> +0.34、H<sup>+</sup> 0.00、Pb<sup>2+</sup> −0.13、Fe<sup>2+</sup> −0.44、Zn<sup>2+</sup> −0.76、Al<sup>3+</sup> −1.66、Mg<sup>2+</sup> −2.38。</p>
+    </div>
+  </details>
+
+  <details class="note-block" id="n33">
+    <summary><span class="tag">1-3.2</span>電位計算規則與 ΔE° 的應用（計算核心）<span class="chev">›</span></summary>
+    <div class="note-body">
+      <div class="tblwrap"><table>
+        <tr><th>操作</th><th>E° 如何變</th><th>例</th></tr>
+        <tr><td>半反應<b>逆寫</b></td><td>同值<b>異號</b></td><td>Zn 氧化 +0.76 ↔ Zn<sup>2+</sup> 還原 −0.76</td></tr>
+        <tr><td>係數同乘 n 倍</td><td><b>不變</b>（電位是傾向，與數量無關）</td><td>2Cu → 2Cu<sup>2+</sup> + 4e<sup>−</sup>，E° 仍 −0.34 V</td></tr>
+        <tr><td>兩半反應相加成<b>全反應</b>（電子抵消）</td><td>可直接相加</td><td>0.34 + 0.76 = 1.10 V（鋅銅電池）</td></tr>
+        <tr><td>相加成<b>另一半反應</b></td><td>先換成電位能 Q×E（即 nE）再用赫斯定律</td><td>Fe → Fe<sup>3+</sup> + 3e<sup>−</sup>：3x = 2(0.44) + 1(−0.77)，x = <b>0.04 V</b></td></tr>
+      </table></div>
+      <div class="eq center"><b>ΔE° = 陰極還原電位 − 陽極還原電位 = 陰極還原電位 + 陽極氧化電位</b></div>
+      <ul>
+        <li>例 Cu–Ag<sup>+</sup> 電池：Cu 是陽極、Ag 是陰極，ΔE° = 0.80 − 0.34 = <b>0.46 V</b>。</li>
+        <li><b>ΔE° &gt; 0：自發</b>（向右）；<b>ΔE° &lt; 0：非自發</b>。ΔE° 越大，平衡常數 K 越大、趨勢越明顯，但<b>速率不一定快</b>。</li>
+        <li>對照 ΔH（相加用 +、係數乘 n、逆寫變號）與 K（相加用 ×、係數 K<sup>n</sup>、逆寫 1/K）：E° 係數乘 n 時<b>不變</b>、逆寫<b>變號</b>。</li>
+      </ul>
+      <h4>非標準狀態：用勒沙特列判斷電壓升降</h4>
+      <ul>
+        <li>反應有利於生成物（正反應）→ 電位差<b>升高</b>；有利於反應物（逆反應）→ <b>降低</b>；達平衡 → 0。</li>
+        <li>鋅銅電池：稀釋陽極 Zn<sup>2+</sup>（生成物變少）→ 電壓<b>變大</b>；稀釋陰極 Cu<sup>2+</sup>（反應物變少）→ 電壓<b>變小</b>。加水到哪邊，效果相反——你手寫的「變大／變小」就是這個。</li>
+        <li>電極面積變大：電壓<b>不變</b>（只影響電流／速率）。鹽橋口徑、U 型管粗細也不改變電壓。</li>
+        <li>實測電壓常略低於理論值：電池<b>內電阻</b>、濃度非 1 M、溫度非 25°C 都會影響（標記題 Q8 的陷阱）。</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="note-block" id="n34">
+    <summary><span class="tag">1-3.3</span>商用電池：一次電池（碳鋅 vs 鹼性）<span class="chev">›</span></summary>
+    <div class="note-body">
+      <div class="tblwrap"><table>
+        <tr><th>分類</th><th>說明</th><th>例子</th></tr>
+        <tr><td>一次電池（原電池）</td><td>不可充電</td><td>碳鋅、鹼性電池</td></tr>
+        <tr><td>二次電池（蓄電池）</td><td>可重複充電</td><td>鉛蓄電池、鋰電池</td></tr>
+        <tr><td>燃料電池</td><td>填充燃料供電</td><td>氫氧燃料電池</td></tr>
+      </table></div>
+      <h4>碳鋅電池（勒克朗社／酸性乾電池，約 1.5 V）</h4>
+      <ul>
+        <li>陽極（−）：鋅殼，Zn → Zn<sup>2+</sup> + 2e<sup>−</sup>；陰極（+）：石墨棒（惰性電極）；電解液：NH<sub>4</sub>Cl（弱酸性鹽類）、ZnCl<sub>2</sub>、MnO<sub>2</sub> 澱粉糊。</li>
+        <li>陰極：2NH<sub>4</sub><sup>+</sup> + 2e<sup>−</sup> → 2NH<sub>3</sub> + H<sub>2</sub>。H<sub>2</sub> 附在石墨表面造成<b>極化現象</b>（電壓下降）；MnO<sub>2</sub> 負責去極化：2MnO<sub>2</sub> + H<sub>2</sub> → Mn<sub>2</sub>O<sub>3</sub> + H<sub>2</sub>O；ZnCl<sub>2</sub> 吸收 NH<sub>3</sub>：ZnCl<sub>2</sub> + 2NH<sub>3</sub> → Zn(NH<sub>3</sub>)<sub>2</sub>Cl<sub>2</sub>。</li>
+        <li>全反應：Zn + 2MnO<sub>2</sub> + 2NH<sub>4</sub><sup>+</sup> + 2Cl<sup>−</sup> → Zn(NH<sub>3</sub>)<sub>2</sub>Cl<sub>2</sub> + Mn<sub>2</sub>O<sub>3</sub> + H<sub>2</sub>O。</li>
+        <li>缺點：瞬間大電流時電壓不穩（閃光燈）；H<sub>2</sub> 未及時去除會使外殼變形、電解液外漏。適合時鐘等低耗電、持續放電設備。</li>
+      </ul>
+      <h4>鹼性電池（約 1.5 V）</h4>
+      <ul>
+        <li>陽極（−）：鋅粉；陰極（+）：石墨；電解液：KOH + MnO<sub>2</sub>。KOH 參與反應但<b>總量不消耗</b>（你手寫的重點）。</li>
+        <li>陰極：2MnO<sub>2</sub> + H<sub>2</sub>O + 2e<sup>−</sup> → Mn<sub>2</sub>O<sub>3</sub> + 2OH<sup>−</sup>；陽極：Zn + 2OH<sup>−</sup> → ZnO + H<sub>2</sub>O + 2e<sup>−</sup>；全反應：Zn + 2MnO<sub>2</sub> → ZnO + Mn<sub>2</sub>O<sub>3</sub>。</li>
+        <li>無氣體產物 → 無極化、電壓穩定、不脹殼；適合刮鬍刀等瞬間大電流。缺點：KOH 強鹼腐蝕，長期放置可能漏液（遙控器不建議長期裝）。</li>
+      </ul>
+      <div class="memory"><b>比較口訣：</b>兩者同電壓（1.5 V）、同電極（Zn 陽極、石墨陰極）；差在電解液（NH<sub>4</sub>Cl 酸性 vs KOH 鹼性）與有無 H<sub>2</sub> 極化。</div>
+    </div>
+  </details>
+
+  <details class="note-block" id="n35">
+    <summary><span class="tag">1-3.3</span>二次電池：鉛蓄電池與鋰電池<span class="chev">›</span></summary>
+    <div class="note-body">
+      <h4>鉛蓄電池（鉛酸電池，單顆約 2 V；汽車電瓶 6 顆串聯 12 V）</h4>
+      <ul>
+        <li>陽極（−，放電）：Pb；陰極（+，放電）：PbO<sub>2</sub>；電解液：稀硫酸。</li>
+        <li>放電陰極：PbO<sub>2</sub> + 4H<sup>+</sup> + SO<sub>4</sub><sup>2−</sup> + 2e<sup>−</sup> → PbSO<sub>4</sub> + 2H<sub>2</sub>O（ΔE° 貢獻 1.68 V）</li>
+        <li>放電陽極：Pb + SO<sub>4</sub><sup>2−</sup> → PbSO<sub>4</sub> + 2e<sup>−</sup>（0.35 V）；全反應 ΔE° = <b>2.03 V</b>：</li>
+      </ul>
+      <div class="eq center">Pb + PbO<sub>2</sub> + 4H<sup>+</sup> + 2SO<sub>4</sub><sup>2−</sup> ⇌ 2PbSO<sub>4</sub> + 2H<sub>2</sub>O（放電→／充電←）</div>
+      <ul>
+        <li>放電：兩極都生成 PbSO<sub>4</sub>，<b>兩極重量都增加</b>（你手寫的重點）；硫酸被消耗，電解液<b>密度下降、pH 上升</b>。充電完全相反（密度增高、pH 下降）。可用比重計測密度判斷是否需充電。</li>
+        <li>充電時 Pb 極接外電源負極（變陰極）、PbO<sub>2</sub> 極接正極（變陽極）；但「鉛極永遠是負極、PbO<sub>2</sub> 極永遠是正極」的<b>正負極身分不變</b>，變的是陰陽極。</li>
+        <li>保養：傳統式需補水（水蒸發使硫酸太濃、PbSO<sub>4</sub> 固化包覆電極就充不回來）；免加水式用密封技術減緩蒸發；長期不用也要定期發動充電。</li>
+      </ul>
+      <h4>鋰電池（3.7 V）</h4>
+      <ul>
+        <li>陽極（−）：石墨與鋰複合材料 Li<sub>x</sub>C<sub>6</sub>；陰極（+）：鋰鈷氧化物 Li<sub>(1−x)</sub>CoO<sub>2</sub>；電解液溶質：過氯酸鋰 LiClO<sub>4</sub>。</li>
+        <li>放電：Li<sub>x</sub>C<sub>6</sub> → xLi<sup>+</sup> + 6C + xe<sup>−</sup>（陽極氧化）；Li<sub>(1−x)</sub>CoO<sub>2</sub> + xLi<sup>+</sup> + xe<sup>−</sup> → LiCoO<sub>2</sub>（陰極還原）。<b>Li<sup>+</sup> 經隔離膜由陽極移向陰極</b>，電子走外線路。</li>
+        <li>特性：輕、能量密度高、<b>無記憶效應</b>（沒放完就充電不減容量）。</li>
+        <li>鋰離子（Li-ion）：液態有機溶劑電解液，可能外漏、蒸氣易燃易爆，手機／筆電常用。鋰聚合物（Li-polymer）：凝膠狀高分子電解質，流動性差、不易外漏，較安全，藍牙耳機等可攜裝置用。</li>
+        <li>保養：避免過度放電生成過多鋰離子與鈷氧化物長時間接觸的不可逆反應（生成氧化鋰、氧化鈷，壽命大減）。</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="note-block" id="n36">
+    <summary><span class="tag">1-3.3</span>燃料電池（氫氧燃料電池）<span class="chev">›</span></summary>
+    <div class="note-body">
+      <p>可燃物不經燃燒、直接把化學能轉成電能的裝置。燃料與 O<sub>2</sub> 分別注入陽、陰極，用催化劑改變反應途徑；<b>全反應式與直接燃燒相同，但途徑不同</b>，所以不經熱能、效率比傳統火力發電高。</p>
+      <h4>鹼性氫氧燃料電池（電解液濃 KOH，電極石墨惰性）</h4>
+      <div class="eq">陽極（−）：2H<sub>2</sub> + 4OH<sup>−</sup> → 4H<sub>2</sub>O + 4e<sup>−</sup>（課本寫 H<sub>2</sub> + 2OH<sup>−</sup> → 2H<sub>2</sub>O + 2e<sup>−</sup>，ΔE° = 0.83 V）</div>
+      <div class="eq">陰極（+）：O<sub>2</sub> + 2H<sub>2</sub>O + 4e<sup>−</sup> → 4OH<sup>−</sup>（ΔE° = 0.40 V）</div>
+      <div class="eq center">全反應：2H<sub>2</sub> + O<sub>2</sub> → 2H<sub>2</sub>O，ΔE° = <b>1.23 V</b>，理論能量轉換效率約 <b>83%</b></div>
+      <ul>
+        <li>陰極永遠通 O<sub>2</sub> 被還原；陽極通燃料（H<sub>2</sub> → 氫氧燃料電池；甲醇 → 甲醇燃料電池）。</li>
+        <li>缺點：三相（氣體燃料、液態電解質、固態電極）接觸面小、反應速率低、電流不足；KOH 腐蝕性強易漏；鉑／鈀催化劑昂貴。</li>
+      </ul>
+    </div>
+  </details>
+  <details class="note-block" id="n41">
+    <summary><span class="tag">1-4.1</span>電解原理：正負極與電池相反（最大陷阱）<span class="chev">›</span></summary>
+    <div class="note-body">
+      <p><b>電解</b>：外加電壓、提供電能，迫使非自發性氧化還原反應（ΔE° &lt; 0）發生。例：2H<sub>2</sub> + O<sub>2</sub> → 2H<sub>2</sub>O 的 ΔE° = +1.23 V（自發，燃料電池）；逆反應電解水 ΔE° = −1.23 V，外加電壓至少要大於 1.23 V（實際因內電阻需更大）。</p>
+      <div class="tblwrap"><table>
+        <tr><th></th><th>化學電池（放電）</th><th>電解槽</th></tr>
+        <tr><td>陽極（氧化）</td><td><b>負極（−）</b>，電子流出</td><td><b>正極（+）</b>，接電源正極，陰離子移向此極</td></tr>
+        <tr><td>陰極（還原）</td><td><b>正極（+）</b>，電子流入</td><td><b>負極（−）</b>，接電源負極，陽離子移向此極</td></tr>
+        <tr><td>自發性</td><td>自發，ΔE° &gt; 0</td><td>非自發，ΔE° &lt; 0，需外加電壓 &gt; |ΔE°|</td></tr>
+      </table></div>
+      <div class="callout red"><p><b>永遠不變：陽極氧化、陰極還原。</b>會變的只有正負號。看到題目先分清楚是電池還是電解，再判斷正負。</p></div>
+      <ul>
+        <li>惰性電極：石墨（C）、鉑（Pt）、金（Au），不參與反應；未特別說明材質時視為惰性。</li>
+        <li>活性電極：惰性以外的金屬電極，電解時可能競相參與氧化（如 Cu、Ag、Fe、Zn 當陽極會先溶解）。</li>
+        <li>電解液：電解質水溶液或熔融態離子化合物。</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="note-block" id="n42">
+    <summary><span class="tag">1-4.1</span>電解產物判斷：熔融鹽與水溶液競爭<span class="chev">›</span></summary>
+    <div class="note-body">
+      <p>原則：可能發生的半反應中，<b>電位（E°）越大越容易發生</b>。陽極比氧化電位、陰極比還原電位，水永遠是參賽者之一。</p>
+      <h4>1. 熔融離子化合物（無水競爭，簡單）</h4>
+      <p>陽離子移向陰極得電子還原；陰離子移向陽極失電子氧化。例 <b>當士法（Downs process）</b>：NaCl(s) 加 CaCl<sub>2</sub> 作助熔劑、加熱熔融、惰性電極電解製鈉：陽極 2Cl<sup>−</sup> → Cl<sub>2</sub> + 2e<sup>−</sup>；陰極 Na<sup>+</sup> + e<sup>−</sup> → Na；全反應 2NaCl → 2Na + Cl<sub>2</sub>（ΔE° = −4.07 V）。液態鈉密度比熔鹽小，浮上來析出。</p>
+      <h4>2. 水溶液（兩極都要和水競爭）</h4>
+      <div class="tblwrap"><table>
+        <tr><th>電極</th><th>優先反應者</th><th>說明</th></tr>
+        <tr><td rowspan="3"><b>陽極（+）</b><br>比氧化電位</td><td><b>活性電極本身</b>（Cu、Ag…）</td><td>先氧化溶解：M → M<sup>n+</sup> + ne<sup>−</sup>，不必考慮水與電解質</td></tr>
+        <tr><td>OH<sup>−</sup>、I<sup>−</sup>、Br<sup>−</sup>、<b>濃</b> Cl<sup>−</sup></td><td>氧化電位大於水，先被氧化：4OH<sup>−</sup> → O<sub>2</sub> + 2H<sub>2</sub>O + 4e<sup>−</sup>（E° = −0.40 V）；2Br<sup>−</sup> → Br<sub>2</sub> + 2e<sup>−</sup>（−1.07 V）</td></tr>
+        <tr><td>F<sup>−</sup>、<b>稀</b> Cl<sup>−</sup>、NO<sub>3</sub><sup>−</sup>、SO<sub>4</sub><sup>2−</sup>、CO<sub>3</sub><sup>2−</sup> 等含氧酸根</td><td>氧化電位小於水 → <b>水被氧化</b>：2H<sub>2</sub>O → O<sub>2</sub> + 4H<sup>+</sup> + 4e<sup>−</sup>（E° = −1.23 V），陽極產 O<sub>2</sub>、附近變酸</td></tr>
+        <tr><td rowspan="2"><b>陰極（−）</b><br>比還原電位<br>（電極不反應）</td><td>Cu<sup>2+</sup>、H<sup>+</sup>、Ag<sup>+</sup>、Hg<sup>2+</sup>、Zn<sup>2+</sup>、Cr<sup>3+</sup> 等</td><td>還原電位大於水，先被還原析出：Cu<sup>2+</sup> + 2e<sup>−</sup> → Cu（+0.34 V）；酸中 H<sup>+</sup> → H<sub>2</sub>（0.00 V）</td></tr>
+        <tr><td>1A<sup>+</sup>、2A<sup>2+</sup>、Al<sup>3+</sup>、Mn<sup>2+</sup> 等</td><td>還原電位小於水 → <b>水被還原</b>：2H<sub>2</sub>O + 2e<sup>−</sup> → H<sub>2</sub> + 2OH<sup>−</sup>（E° = −0.83 V），陰極產 H<sub>2</sub>、附近變鹼</td></tr>
+      </table></div>
+      <div class="memory"><b>濃稀 Cl<sup>−</sup> 是分水嶺：</b>濃食鹽水陽極產 Cl<sub>2</sub>（鹼氯工業）；稀食鹽水陽極產 O<sub>2</sub>，等於電解水。電解 NaOH、H<sub>2</sub>SO<sub>4</sub>、Na<sub>2</sub>SO<sub>4</sub>、KNO<sub>3</sub> 水溶液，結果都相當於電解水（H<sub>2</sub> : O<sub>2</sub> = 2 : 1）。</div>
+      <h4>例：惰性電極電解 KI(aq)</h4>
+      <ul>
+        <li>陽極：I<sup>−</sup> 氧化電位大於水 → 2I<sup>−</sup> → I<sub>2</sub> + 2e<sup>−</sup>；I<sub>2</sub> + I<sup>−</sup> → I<sub>3</sub><sup>−</sup> 使溶液呈黃褐色。檢驗：加澱粉呈<b>藍色</b>；加正己烷呈<b>紫色</b>（上層）。</li>
+        <li>陰極：K<sup>+</sup> 還原電位小於水 → 水被還原產 H<sub>2</sub> 與 OH<sup>−</sup>，溶液呈鹼性。檢驗：H<sub>2</sub> 點火有淡藍色火焰、爆鳴聲；酚酞呈<b>紅色</b>。</li>
+        <li>全反應：2I<sup>−</sup> + 2H<sub>2</sub>O → I<sub>2</sub> + H<sub>2</sub> + 2OH<sup>−</sup>。</li>
+      </ul>
+      <h4>快速判斷表（課本立即動手 1 型，惰性電極）</h4>
+      <div class="tblwrap"><table>
+        <tr><th>電解液</th><th>陽極產物</th><th>陰極產物</th><th>pH 變化</th></tr>
+        <tr><td>KF(l) 熔融</td><td>F<sub>2</sub></td><td>K</td><td>—（無水）</td></tr>
+        <tr><td>CuSO<sub>4</sub>(aq)，Pt 電極</td><td>O<sub>2</sub></td><td>Cu</td><td>下降（產 H<sup>+</sup>）</td></tr>
+        <tr><td>CuSO<sub>4</sub>(aq)，Cu 電極</td><td>Cu 溶解（Cu → Cu<sup>2+</sup>）</td><td>Cu 析出</td><td>不變（濃度不變）</td></tr>
+        <tr><td>濃 NaCl(aq)</td><td>Cl<sub>2</sub></td><td>H<sub>2</sub>（+ NaOH）</td><td>上升</td></tr>
+        <tr><td>稀 NaCl(aq)</td><td>O<sub>2</sub></td><td>H<sub>2</sub></td><td>大致不變（電解水）</td></tr>
+        <tr><td>NaOH(aq)，C 電極</td><td>O<sub>2</sub></td><td>H<sub>2</sub></td><td>濃度上升（水減少）</td></tr>
+      </table></div>
+    </div>
+  </details>
+
+  <details class="note-block" id="n43">
+    <summary><span class="tag">1-4.2</span>法拉第電解定律（計算核心）<span class="chev">›</span></summary>
+    <div class="note-body">
+      <ul>
+        <li><b>第一定律：</b>電解同一反應物，產物量 w 與通入總電量 Q 成正比（w ∝ Q）。</li>
+        <li><b>第二定律：</b>相同電量電解不同物質，產物質量 w 與莫耳質量 M 成正比、與價數 x 成反比（w ∝ M/x）。</li>
+        <li>合併：w ∝ MQ/x。用化學計量算最穩。</li>
+      </ul>
+      <div class="eq center"><b>Q（庫侖）= I（安培）× t（秒）；1 莫耳電子電量 = 96500 C = 1 F（法拉第）</b></div>
+      <div class="eq center">電子莫耳數 n<sub>e<sup>−</sup></sub> = Q / 96500 = I t / 96500；A<sup>x+</sup> + xe<sup>−</sup> → A，w = M Q / (x × 96500)</div>
+      <h4>解題三步驟</h4>
+      <ol>
+        <li>Q = I × t（t 換成<b>秒</b>！分鐘 ×60 是最常見的錯）。</li>
+        <li>n<sub>e<sup>−</sup></sub> = Q/96500。</li>
+        <li>用半反應係數比換成產物莫耳數，再乘莫耳質量得克數；反過來求電量或氧化數也一樣（見標記題電解 Q6、Q7）。</li>
+      </ol>
+      <div class="callout"><p>例：通入 1 F 析出 1 mol Ag（Ag<sup>+</sup> + e<sup>−</sup>）；通入 1 F 只能析出 ½ mol Ca（Ca<sup>2+</sup> + 2e<sup>−</sup>，20 克）、⅓ mol Al（Al<sup>3+</sup> + 3e<sup>−</sup>，9 克）。價數越大，同電量析出越少。</p></div>
+    </div>
+  </details>
+
+  <details class="note-block" id="n44">
+    <summary><span class="tag">1-4.3</span>電解的工業應用：霍爾法、鹼氯、精煉銅<span class="chev">›</span></summary>
+    <div class="note-body">
+      <h4>霍爾法製鋁</h4>
+      <ul>
+        <li>Al 還原力大於碳、Al<sup>3+</sup> 還原電位又小於水 → 不能用煤焦還原、不能電解水溶液，只能<b>電解熔融氧化鋁</b>。</li>
+        <li>純化：鋁礬土（主成分 Al<sub>2</sub>O<sub>3</sub>）利用鋁的<b>兩性</b>溶於強鹼：Al<sub>2</sub>O<sub>3</sub> + 2OH<sup>−</sup> + 3H<sub>2</sub>O → 2Al(OH)<sub>4</sub><sup>−</sup>；濾掉含鐵雜質後通 CO<sub>2</sub> 再析出 Al<sub>2</sub>O<sub>3</sub>。</li>
+        <li>熔融：Al<sub>2</sub>O<sub>3</sub> 熔點 2050°C，加<b>冰晶石 Na<sub>3</sub>AlF<sub>6</sub></b> 作助熔劑降至約 1000°C。</li>
+        <li>電極皆石墨：陰極 Al<sup>3+</sup> + 3e<sup>−</sup> → Al(l)；陽極 2O<sup>2−</sup> → O<sub>2</sub> + 4e<sup>−</sup>；全反應 2Al<sub>2</sub>O<sub>3</sub> → 4Al + 3O<sub>2</sub>。高溫 O<sub>2</sub> 與石墨陽極反應成 CO<sub>2</sub>，<b>陽極會消耗、需定期更換</b>。</li>
+        <li>耗能：產 1 mol Al（27 克）需 3 F = 289500 C，極耗能 → 回收鋁製品很重要。</li>
+      </ul>
+      <h4>鹼氯工業（電解濃食鹽水）</h4>
+      <div class="eq">陽極（+）：2Cl<sup>−</sup> → Cl<sub>2</sub> + 2e<sup>−</sup>；陰極（−）：2H<sub>2</sub>O + 2e<sup>−</sup> → H<sub>2</sub> + 2OH<sup>−</sup></div>
+      <div class="eq center">淨反應：2Cl<sup>−</sup> + 2H<sub>2</sub>O → Cl<sub>2</sub> + H<sub>2</sub> + 2OH<sup>−</sup>（Na<sup>+</sup> 不參與，量不變）</div>
+      <ul>
+        <li>產物三寶：Cl<sub>2</sub>（陽極）、H<sub>2</sub> 與 NaOH（陰極）。</li>
+        <li>兩極間放<b>陽離子交換膜</b>：只讓 Na<sup>+</sup> 通過，防止 Cl<sub>2</sub> 與 OH<sup>−</sup> 反應（Cl<sub>2</sub> + 2OH<sup>−</sup> → Cl<sup>−</sup> + ClO<sup>−</sup> + H<sub>2</sub>O）降低 NaOH 產率。</li>
+      </ul>
+      <h4>電解精煉銅（粗銅 99.4% → 純銅 99.9%）</h4>
+      <ul>
+        <li>陽極（+）：<b>粗銅</b>，Cu → Cu<sup>2+</sup> + 2e<sup>−</sup>（溶解補充 Cu<sup>2+</sup>）；陰極（−）：<b>純銅</b>，Cu<sup>2+</sup> + 2e<sup>−</sup> → Cu（析出）；電解液含 Cu<sup>2+</sup> 水溶液。</li>
+        <li>雜質分兩類：氧化電位比銅大的（Fe、Zn 等）被氧化溶入溶液但不在陰極析出；氧化電位比銅小的貴金屬（Ag、Pt、Au）不被氧化，沉積槽底稱<b>陽極泥（陽極淤渣）</b>，可回收貴金屬。</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="note-block" id="n45">
+    <summary><span class="tag">1-4.3</span>電鍍、化學電鍍與防鏽<span class="chev">›</span></summary>
+    <div class="note-body">
+      <h4>電解電鍍（口訣：被鍍物接負極）</h4>
+      <div class="tblwrap"><table>
+        <tr><th>部位</th><th>接法</th><th>例：鐵湯匙鍍銀</th></tr>
+        <tr><td>陽極（+）</td><td>擬鍍金屬，接電源正極（氧化溶解補充離子）</td><td>銀塊：Ag → Ag<sup>+</sup> + e<sup>−</sup></td></tr>
+        <tr><td>陰極（−）</td><td><b>被鍍物</b>，接電源負極（還原析出）</td><td>鐵湯匙：Ag<sup>+</sup> + e<sup>−</sup> → Ag</td></tr>
+        <tr><td>電解液</td><td>含擬鍍金屬離子的鹽類水溶液</td><td>含 Ag<sup>+</sup> 的可溶性鹽溶液</td></tr>
+      </table></div>
+      <h4>化學電鍍（無電電鍍）</h4>
+      <p>不外加電能，靠溶液成分自發氧化還原使金屬沉積；被鍍物可用非金屬。例<b>銀鏡反應</b>：葡萄糖（還原劑）還原多侖試劑（二氨銀錯離子）生成銀鏡。</p>
+      <div class="eq">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 2Ag(NH<sub>3</sub>)<sub>2</sub><sup>+</sup> + 3OH<sup>−</sup> → C<sub>5</sub>H<sub>11</sub>O<sub>5</sub>COO<sup>−</sup> + 2Ag + 4NH<sub>3</sub> + 2H<sub>2</sub>O</div>
+      <h4>防鏽（鐵鏽 Fe<sub>2</sub>O<sub>3</sub>·xH<sub>2</sub>O，生鏽需 O<sub>2</sub> 與 H<sub>2</sub>O 同時存在）</h4>
+      <ul>
+        <li><b>隔絕接觸：</b>防潮箱、塗油漆（如 Pb<sub>3</sub>O<sub>4</sub> 鉛丹／紅丹）、鍍不易氧化金屬。</li>
+        <li><b>馬口鐵（鍍錫，Sn）：</b>氧化電位 Sn 0.14 V &lt; Fe 0.44 V。鍍層完整時隔絕空氣；<b>一旦破裂露出鐵，鐵氧化電位較大、比沒鍍時更易生鏽</b>（錫反而加速鐵鏽）。</li>
+        <li><b>白鐵（鍍鋅，Zn）＝陰極防護法：</b>Zn 氧化電位 0.76 V &gt; Fe，鍍層破損時鋅優先被氧化（犧牲陽極）、生成緻密氧化物保護鐵，延緩生鏽。</li>
+        <li><b>製成合金：</b>鐵加鉻、鎳成不鏽鋼，改變金屬本身易被氧化的特性。</li>
+      </ul>
+      <div class="memory"><b>馬口鐵 vs 白鐵一句話：</b>錫比鐵「懶」（氧化電位小）→ 破了鐵先鏽、鏽更快；鋅比鐵「勤」（氧化電位大）→ 破了鋅先鏽、保護鐵。</div>
+    </div>
+  </details>
+  </div>
+</section>
+
+<!-- ================= 閃卡 ================= -->
+<section class="page" id="sec-cards">
+  <h2>閃卡快速記</h2>
+  <p class="muted">點卡片翻面。標記「還不熟」的會留下來，之後可只複習不熟的。進度自動儲存。</p>
+  <div class="fc-wrap">
+    <div class="toolbar" style="justify-content:center">
+      <button class="btn small ghost" id="fcShuffle">隨機洗牌</button>
+      <button class="btn small ghost" id="fcOnlyUnknown">只看不熟（<span id="fcUnknownCount">0</span>）</button>
+      <button class="btn small ghost" id="fcReset">重置進度</button>
+    </div>
+    <p class="small muted" style="text-align:center" id="fcMeta">–</p>
+    <div class="progress"><i id="fcProgBar"></i></div>
+    <div class="fc-scene">
+      <div class="fc-card" id="fcCard" role="button" aria-label="閃卡，點擊翻面" tabindex="0">
+        <div class="fc-face fc-front">
+          <span class="fc-cat" id="fcCatF">–</span>
+          <div class="q" id="fcQ">–</div>
+          <div class="hint">點一下看答案</div>
+        </div>
+        <div class="fc-face fc-back">
+          <span class="fc-cat" id="fcCatB">–</span>
+          <div class="a" id="fcA">–</div>
+        </div>
+      </div>
+    </div>
+    <div class="fc-controls">
+      <button class="btn ghost" id="fcPrev">上一張</button>
+      <button class="btn dont" id="fcDont">還不熟</button>
+      <button class="btn know" id="fcKnow">我會了</button>
+      <button class="btn ghost" id="fcNext">下一張</button>
+    </div>
+    <p class="small muted" style="text-align:center" id="fcSummary"></p>
+  </div>
+</section>
+
+<!-- ================= 計算 ================= -->
+<section class="page" id="sec-calc">
+  <h2>公式與計算機</h2>
+  <p class="muted">四台小計算機對應四種必考計算。先自己算、再用它驗算，考場上就知道步驟對不對。</p>
+  <div class="grid c2">
+    <div class="card calc">
+      <h3>1. 電池電位差 ΔE°</h3>
+      <div class="eq center">ΔE° = 陰極還原電位 − 陽極還原電位</div>
+      <label for="deCathodeSel">陰極（還原）半反應</label>
+      <select id="deCathodeSel"></select>
+      <label for="deCathode">陰極還原電位 E°（V）</label>
+      <input id="deCathode" type="number" step="0.01" value="0.34">
+      <label for="deAnodeSel">陽極（氧化）對應的還原半反應</label>
+      <select id="deAnodeSel"></select>
+      <label for="deAnode">陽極還原電位 E°（V）</label>
+      <input id="deAnode" type="number" step="0.01" value="-0.76">
+      <div class="result" id="deResult"></div>
+    </div>
+
+    <div class="card calc">
+      <h3>2. 氧化還原滴定</h3>
+      <div class="eq center">C<sub>氧化</sub>V<sub>氧化</sub>a = C<sub>還原</sub>V<sub>還原</sub>b</div>
+      <label for="tiUnknown">要求哪一個？</label>
+      <select id="tiUnknown">
+        <option value="cred">還原劑濃度 C（還原）</option>
+        <option value="cox">氧化劑濃度 C（氧化）</option>
+        <option value="vox">氧化劑體積 V（氧化）</option>
+        <option value="vred">還原劑體積 V（還原）</option>
+      </select>
+      <div class="form2">
+        <div><label for="tiCox">C 氧化劑（M）</label><input id="tiCox" type="number" step="any" value="0.02"></div>
+        <div><label for="tiVox">V 氧化劑（mL）</label><input id="tiVox" type="number" step="any" value="25"></div>
+        <div><label for="tiA">a 氧化劑得電子數</label><input id="tiA" type="number" step="any" value="5"></div>
+        <div><label for="tiCred">C 還原劑（M）</label><input id="tiCred" type="number" step="any" value="0.1"></div>
+        <div><label for="tiVred">V 還原劑（mL）</label><input id="tiVred" type="number" step="any" value="25"></div>
+        <div><label for="tiB">b 還原劑失電子數</label><input id="tiB" type="number" step="any" value="1"></div>
+      </div>
+      <div class="result" id="tiResult"></div>
+      <p class="small muted">預設例：0.02 M 酸性 KMnO<sub>4</sub>（a=5）滴定 25 mL Fe<sup>2+</sup>（b=1）用掉 25 mL → Fe<sup>2+</sup> 濃度 = 0.10 M。</p>
+    </div>
+
+    <div class="card calc">
+      <h3>3. 法拉第電解</h3>
+      <div class="eq center">Q = I t；n<sub>e<sup>−</sup></sub> = Q/96500；w = M Q/(x·96500)</div>
+      <div class="form2">
+        <div><label for="faI">電流 I（A）</label><input id="faI" type="number" step="any" value="10"></div>
+        <div><label for="faT">時間 t（分鐘）</label><input id="faT" type="number" step="any" value="96.5"></div>
+        <div><label for="faM">產物莫耳質量 M（g/mol）</label><input id="faM" type="number" step="any" value="52"></div>
+        <div><label for="faX">每個產物需電子數 x</label><input id="faX" type="number" step="any" value="2"></div>
+      </div>
+      <div class="result" id="faResult"></div>
+      <p class="small muted">預設就是標記題電解 Q7：10 A、96.5 分鐘、Cr（52）、x=2 → 析出 15.6 克。改 x 試試看哪個符合題目給的質量。</p>
+    </div>
+
+    <div class="card calc">
+      <h3>4. 氧化數速查</h3>
+      <p class="small muted">選一個常見物種，看關鍵原子的氧化數與算法。考前把這張表掃一遍，反應判斷就快了。</p>
+      <label for="oxSel">物種</label>
+      <select id="oxSel"></select>
+      <div class="result" id="oxResult"></div>
+      <div class="callout" style="margin-bottom:0"><p class="small">自己算的順序：F(−1) → 1A(+1) → 2A(+2) → Al(+3) → H(+1／金屬氫化物−1) → O(−2，過氧化物−1) → 用總和解未知。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 電位表 ================= -->
+<section class="page" id="sec-pot">
+  <h2>標準還原電位表</h2>
+  <p class="muted">數值依課本 p.046（25°C、1 M、1 bar）。<b>越上面：左邊越是強氧化劑</b>；<b>越下面：右邊越是強還原劑</b>。點「設陰極／設陽極」可直接送進 ΔE° 計算機。</p>
+  <div class="toolbar">
+    <div class="searchbox">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="potSearch" type="search" placeholder="搜尋物種，例如 Zn、MnO、Ag…" aria-label="搜尋電位表">
+    </div>
+    <button class="btn small ghost" id="potSort">排序：由大到小</button>
+  </div>
+  <div class="empty" id="potEmpty"><h3>找不到這個物種</h3><p>試試元素符號，例如 Fe、Cl、H。</p></div>
+  <div class="tblwrap">
+    <table style="min-width:640px">
+      <thead><tr><th>還原半反應</th><th class="c">E°（V）</th><th>強度</th><th>丟進計算機</th></tr></thead>
+      <tbody id="potBody"></tbody>
+    </table>
+  </div>
+  <div class="callout teal"><p>判讀法：想知道某氧化劑能不能氧化某還原劑——氧化劑的還原電位<b>大於</b>還原劑那一偶的還原電位，反應就自發（ΔE° &gt; 0）。</p></div>
+</section>
+
+<!-- ================= 標記題 ================= -->
+<section class="page" id="sec-quiz">
+  <h2>標記題題庫</h2>
+  <p class="muted">只收你用鉛筆／藍筆標記、圈選或打勾的題目，共 <b class="quizCount">–</b> 題。單選點了立刻判、多選選完按「檢查答案」、填空用下拉選。答錯的會進錯題本，進度自動儲存。</p>
+  <div class="quiz-head">
+    <button class="btn small ghost" id="quizShuffle">隨機出題</button>
+    <button class="btn small ghost" id="quizRetryWrong">只練錯題</button>
+    <button class="btn small ghost" id="quizReset">清除作答紀錄</button>
+    <span class="pill" id="quizScore">得分 –</span>
+  </div>
+  <div class="progress"><i id="quizProgBar"></i></div>
+  <div class="card" style="margin-top:1rem" id="quizCard">
+    <div class="q-meta">
+      <span class="src-tag" id="qSrc">–</span>
+      <span class="type-tag" id="qType">–</span>
+      <span class="muted small" id="qPos">–</span>
+    </div>
+    <h3 id="qTitle" style="margin-top:.7rem">–</h3>
+    <div id="qStem"></div>
+    <div id="qOptions"></div>
+    <div class="verdict" id="qVerdict"></div>
+    <div id="qExplain"></div>
+    <div class="fc-controls" style="justify-content:space-between">
+      <button class="btn ghost" id="qPrev">上一題</button>
+      <button class="btn amber" id="qCheck" style="display:none">檢查答案</button>
+      <button class="btn" id="qNext">下一題</button>
+    </div>
+  </div>
+  <h3 style="margin-top:1.6rem">錯題本</h3>
+  <div id="wrongBook"><p class="muted">還沒有錯題紀錄。先做一輪，錯的會自動收進來。</p></div>
+</section>
+
+<!-- ================= 陷阱 ================= -->
+<section class="page" id="sec-traps">
+  <h2>易錯陷阱清單</h2>
+  <p class="muted">考前最後掃一遍，每一條都是課本或標記題裡埋的雷。</p>
+  <div id="trapList"></div>
+</section>
+
+<!-- ================= 衝刺 ================= -->
+<section class="page" id="sec-sprint">
+  <h2>考前衝刺：兩天計畫</h2>
+  <p class="muted">期末考在 <b>2026-12-27</b>。今晚打地基、明天練題目與背表、考前早上只看速記。勾選進度會儲存。</p>
+  <p class="pill" id="chkSummary">完成度 –</p>
+  <div class="grid c3" id="planGrid" style="align-items:start"></div>
+
+  <div class="toolbar no-print" style="margin-top:1.6rem">
+    <h3 style="margin:0">一頁速記（可列印）</h3>
+    <button class="btn small" id="printBtn">列印／存成 PDF</button>
+  </div>
+</section>
+<section class="page" id="printArea" style="display:none"></section>
+
+<div id="cheatHolder" style="display:none">
+  <div class="cheat" id="cheatSheet">
+    <h3>氧化還原一頁速記（1-1～1-4）</h3>
+    <div class="cheat-grid">
+      <div>
+        <h4>主線</h4>
+        <ul>
+          <li>失 e<sup>−</sup>→氧化數↑→被氧化→還原劑→陽極；得 e<sup>−</sup>→氧化數↓→被還原→氧化劑→陰極</li>
+          <li>陽極永遠氧化、陰極永遠還原；電池陽極−／陰極+，電解陽極+／陰極−</li>
+          <li>強氧化劑+強還原劑→弱+弱（自發方向）</li>
+        </ul>
+        <h4>氧化數優先度</h4>
+        <ul>
+          <li>F −1；1A +1；2A +2；Al +3；H +1（金屬氫化物 −1）</li>
+          <li>O −2；過氧化物 −1；超氧化物 −1/2；OF<sub>2</sub> 中 O +2</li>
+          <li>總和：中性=0、離子=電荷；元素=0</li>
+          <li>範圍：14族 +4~−4；15族 +5~−3；16族 +6~−2；17族 +7~−1（F 除外）</li>
+          <li>最大值只能當氧化劑；最小值只能當還原劑</li>
+        </ul>
+        <h4>電子數字典</h4>
+        <ul>
+          <li>MnO<sub>4</sub><sup>−</sup>：酸得5（→Mn<sup>2+</sup>）、中得3（→MnO<sub>2</sub>）、鹼得1（→MnO<sub>4</sub><sup>2−</sup>）</li>
+          <li>Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> 酸得6；濃HNO<sub>3</sub>得1→NO<sub>2</sub>；稀HNO<sub>3</sub>得3→NO；濃H<sub>2</sub>SO<sub>4</sub>得2→SO<sub>2</sub></li>
+          <li>Fe<sup>2+</sup>失1；C<sub>2</sub>O<sub>4</sub><sup>2−</sup>失2；Sn<sup>2+</sup>失2；SO<sub>3</sub><sup>2−</sup>失2；S<sub>2</sub>O<sub>3</sub><sup>2−</sup>遇I<sub>2</sub>失1、遇Cl<sub>2</sub>失8</li>
+          <li>H<sub>2</sub>O<sub>2</sub>當氧化劑得2→H<sub>2</sub>O；當還原劑失2→O<sub>2</sub></li>
+        </ul>
+        <h4>平衡與滴定</h4>
+        <ul>
+          <li>三原則：電子相等、電荷守恆、原子守恆；酸加H<sup>+</sup>、鹼加OH<sup>−</sup>、H<sub>2</sub>O補H/O</li>
+          <li>5Fe<sup>2+</sup>+MnO<sub>4</sub><sup>−</sup>+8H<sup>+</sup>→5Fe<sup>3+</sup>+Mn<sup>2+</sup>+4H<sub>2</sub>O</li>
+          <li>滴定：C<sub>氧</sub>V<sub>氧</sub>a=C<sub>還</sub>V<sub>還</sub>b</li>
+          <li>MnO<sub>4</sub><sup>−</sup>自身指示劑：無色→淡粉紅為終點</li>
+          <li>直接碘滴定測還原劑（無色→藍）；間接測氧化劑（藍→無色），Δn<sub>氧</sub>×2=Δn<sub>S<sub>2</sub>O<sub>3</sub><sup>2−</sup></sub>×1</li>
+        </ul>
+      </div>
+      <div>
+        <h4>電池與電位</h4>
+        <ul>
+          <li>鋅銅：Zn陽極−溶解、Cu陰極+析出藍色變淡、1.10 V；鹽橋陽離子→陰極、陰離子→陽極</li>
+          <li>標準狀態 25°C／1 M／1 bar；SHE E°=0；Zn還原−0.76、Cu還原+0.34、Ag<sup>+</sup>+0.80、Pb<sup>2+</sup>−0.13</li>
+          <li>逆寫異號；係數乘n電位不變；ΔE°=陰極還原−陽極還原</li>
+          <li>ΔE°&gt;0自發；越大K越大、速率未必快；沒電ΔE=0平衡</li>
+          <li>稀釋陽極生成物電壓升；稀釋陰極反應物電壓降；面積不影響電壓；實測&lt;理論（內電阻）</li>
+        </ul>
+        <h4>商用電池</h4>
+        <ul>
+          <li>碳鋅1.5V：Zn−／石墨+／NH<sub>4</sub>Cl、MnO<sub>2</sub>，H<sub>2</sub>極化</li>
+          <li>鹼性1.5V：Zn粉−／石墨+／KOH、MnO<sub>2</sub>，無氣體、KOH不消耗</li>
+          <li>鉛蓄2V/顆：Pb−／PbO<sub>2</sub>+／稀H<sub>2</sub>SO<sub>4</sub>；放電兩極增重、密度降pH升；ΔE°=2.03V</li>
+          <li>鋰3.7V：Li<sub>x</sub>C<sub>6</sub>−／Li<sub>(1−x)</sub>CoO<sub>2</sub>+；放電Li<sup>+</sup>陽極→陰極；無記憶效應</li>
+          <li>氫氧燃料：2H<sub>2</sub>+O<sub>2</sub>→2H<sub>2</sub>O，1.23V，效率約83%</li>
+        </ul>
+        <h4>電解判斷</h4>
+        <ul>
+          <li>陽極先看電極：活性電極先溶解；惰性看陰離子：OH<sup>−</sup>、I<sup>−</sup>、Br<sup>−</sup>、濃Cl<sup>−</sup>先氧化，其餘水氧化產O<sub>2</sub></li>
+          <li>陰極：Cu<sup>2+</sup>、H<sup>+</sup>、Ag<sup>+</sup>等先還原；1A、2A、Al<sup>3+</sup>、Mn<sup>2+</sup>則水還原產H<sub>2</sub>+OH<sup>−</sup></li>
+          <li>濃NaCl→Cl<sub>2</sub>+H<sub>2</sub>+NaOH（鹼氯，陽離子交換膜）；稀NaCl≈電解水</li>
+        </ul>
+        <h4>法拉第與應用</h4>
+        <ul>
+          <li>Q=It（t用秒）；n<sub>e<sup>−</sup></sub>=Q/96500；w=MQ/(x·96500)</li>
+          <li>霍爾法：冰晶石降熔點、石墨陽極被O<sub>2</sub>消耗、1 mol Al需3F</li>
+          <li>精煉銅：粗銅陽極+、純銅陰極−、陽極泥Ag/Au/Pt</li>
+          <li>電鍍：被鍍物陰極−、鍍金屬陽極+；銀鏡=化學電鍍</li>
+          <li>馬口鐵Sn破了鐵鏽更快；白鐵Zn犧牲保護（陰極防護）</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>內容依課本照片（1-1～1-4）重新整理為原創筆記；標記題僅收鉛筆／藍筆標記者。進度儲存在這台裝置的瀏覽器中。</footer>
+
+<nav class="bottom" id="bottomNav" aria-label="手機導覽"></nav>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const store={
+  get(k,d){try{const v=localStorage.getItem("chemRedoxV1."+k);return v?JSON.parse(v):d}catch(e){return d}},
+  set(k,v){try{localStorage.setItem("chemRedoxV1."+k,JSON.stringify(v))}catch(e){}}
+};
+
+/* ================= 資料：標準還原電位（課本 p.046） ================= */
+const POTENTIALS=[
+ ["F₂(g) + 2e⁻ → 2F⁻(aq)",2.87],["O₃(g) + 2H⁺(aq) + 2e⁻ → O₂(g) + H₂O(l)",2.07],
+ ["H₂O₂(aq) + 2H⁺(aq) + 2e⁻ → 2H₂O(l)",1.78],["MnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ → Mn²⁺(aq) + 4H₂O(l)",1.49],
+ ["Au³⁺(aq) + 3e⁻ → Au(s)",1.42],["Cl₂(g) + 2e⁻ → 2Cl⁻(aq)",1.36],
+ ["Cr₂O₇²⁻(aq) + 14H⁺(aq) + 6e⁻ → 2Cr³⁺(aq) + 7H₂O(l)",1.33],["O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)",1.23],
+ ["Br₂(l) + 2e⁻ → 2Br⁻(aq)",1.07],["Ag⁺(aq) + e⁻ → Ag(s)",0.80],
+ ["Fe³⁺(aq) + e⁻ → Fe²⁺(aq)",0.77],["I₂(s) + 2e⁻ → 2I⁻(aq)",0.53],
+ ["O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq)",0.40],["Cu²⁺(aq) + 2e⁻ → Cu(s)",0.34],
+ ["2H⁺(aq) + 2e⁻ → H₂(g)",0.00],["Pb²⁺(aq) + 2e⁻ → Pb(s)",-0.13],
+ ["Ni²⁺(aq) + 2e⁻ → Ni(s)",-0.23],["Fe²⁺(aq) + 2e⁻ → Fe(s)",-0.44],
+ ["Zn²⁺(aq) + 2e⁻ → Zn(s)",-0.76],["2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq)",-0.83],
+ ["Mn²⁺(aq) + 2e⁻ → Mn(s)",-1.18],["Al³⁺(aq) + 3e⁻ → Al(s)",-1.66],
+ ["Mg²⁺(aq) + 2e⁻ → Mg(s)",-2.38],["Na⁺(aq) + e⁻ → Na(s)",-2.71],
+ ["Ca²⁺(aq) + 2e⁻ → Ca(s)",-2.76],["Ba²⁺(aq) + 2e⁻ → Ba(s)",-2.90],
+ ["K⁺(aq) + e⁻ → K(s)",-2.92],["Li⁺(aq) + e⁻ → Li(s)",-3.05]
+];
+
+/* ================= 資料：閃卡 ================= */
+const FLASHCARDS=[
+ ["氧化數","氧化數的定義？","把鍵結電子全部給電負度較大者後，該原子的假想電荷。得電子為負、失電子為正；正負號寫在數字前面。"],
+ ["氧化數","判斷優先度順序？","F(−1) → 1A(+1) → 2A(+2) → Al(+3) → H(+1，金屬氫化物−1) → O(−2) → 用總和規則解未知。"],
+ ["氧化數","氧的四種氧化數？","一般−2；過氧化物（H₂O₂）−1；超氧化物（KO₂）平均−1/2；氟化物 OF₂ 中+2、O₂F₂ 中+1。"],
+ ["氧化數","H 什麼時候是 −1？","金屬氫化物，如 NaH。因為 H 電負度大於金屬，電子歸 H。"],
+ ["氧化數","各族氧化數範圍？","14族+4~−4；15族+5~−3；16族+6~−2；17族+7~−1。例外：F 永遠−1、O 沒有+6。"],
+ ["氧化數","丙酮三個碳的個別與平均氧化數？","兩端 CH₃ 碳 −3、中間羰基碳 +2；平均 (−3+2−3)/3 = −4/3。個別必整數、平均可分數。"],
+ ["氧化還原","氧化／還原與氧化劑／還原劑的對應？","失電子、氧化數↑、被氧化 → 是還原劑；得電子、氧化數↓、被還原 → 是氧化劑。"],
+ ["氧化還原","什麼物質不能當還原劑？不能當氧化劑？","關鍵原子在氧化數最大值（如 NO₃⁻ 的 N+5）不能當還原劑；在最小值（如 NH₃ 的 N−3）不能當氧化劑。"],
+ ["氧化還原","自身氧化還原（歧化）例子與陷阱？","2H₂O₂→2H₂O+O₂；3I₂+6OH⁻→5I⁻+IO₃⁻+3H₂O。陷阱：逆反應不算歧化。"],
+ ["強度","自發性氧化還原的趨勢？","強氧化劑＋強還原劑 → 弱氧化劑＋弱還原劑。還原劑越強，其共軛氧化劑越弱。"],
+ ["強度","金屬活性序（還原力強→弱）？","Li Rb K Cs Ba Sr Ca Na Mg Al Mn Zn Cr Fe Co Ni Sn Pb H Cu Hg Ag Pt Au"],
+ ["平衡","平衡三原則？","①得失電子數相等 ②電荷守恆 ③原子守恆。酸性加 H⁺、鹼性加 OH⁻、H₂O 補 H/O。"],
+ ["電子數","KMnO₄ 在酸／中／鹼性得幾電子？產物？","酸性得5→Mn²⁺（紫→近無色）；中性得3→MnO₂（褐）；鹼性得1→MnO₄²⁻（墨綠）。"],
+ ["電子數","K₂Cr₂O₇ 酸性得幾電子？顏色？","得6電子：Cr₂O₇²⁻+14H⁺+6e⁻→2Cr³⁺+7H₂O，橙→綠。"],
+ ["電子數","濃／稀 HNO₃、濃 H₂SO₄ 各得幾電子？","濃硝酸得1→NO₂（紅棕）；稀硝酸得3→NO；濃硫酸得2→SO₂。"],
+ ["電子數","H₂O₂ 兩種角色的半反應？","當氧化劑：H₂O₂+2H⁺+2e⁻→2H₂O。當還原劑：H₂O₂→O₂+2H⁺+2e⁻。都是2電子。"],
+ ["電子數","S₂O₃²⁻ 遇 I₂ 與遇 Cl₂ 失電子數？","遇 I₂ 失1（→½S₄O₆²⁻）；遇 Cl₂ 失8（→2SO₄²⁻）。強氧化劑氧化到底。"],
+ ["電子數","Fe²⁺、C₂O₄²⁻、Sn²⁺、SO₃²⁻ 各失幾電子？","Fe²⁺失1；C₂O₄²⁻失2（→2CO₂）；Sn²⁺失2；SO₃²⁻失2（→SO₄²⁻）。"],
+ ["平衡","Fe²⁺＋MnO₄⁻ 酸性平衡結果？","5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O"],
+ ["滴定","滴定核心公式？","C氧化·V氧化·a = C還原·V還原·b（a、b 為每分子轉移電子數）。本質是得失電子莫耳數相等。"],
+ ["滴定","過錳酸鉀滴定終點怎麼看？","MnO₄⁻ 自身指示劑：滴入紫色消失；還原劑耗盡後多一滴，溶液無色→淡粉紅不褪即終點。"],
+ ["滴定","直接 vs 間接碘滴定？","直接測還原劑（滴 I₃⁻，終點無色→藍）；間接測氧化劑（過量 I⁻ 先反應，再滴 S₂O₃²⁻，終點藍→無色），應用較廣。"],
+ ["滴定","間接碘滴定的電子帳？","Δn待測氧化劑×2 = ΔnI₃⁻×2 = ΔnS₂O₃²⁻×1。碘只是傳電子中介。"],
+ ["電池","鋅銅電池兩極與現象？","Zn 陽極（−）氧化溶解、重量減；Cu²⁺ 陰極（+）還原析出、銅片增重、藍色變淡；1.10 V。"],
+ ["電池","鹽橋的功能與離子流向？","溝通電路、保持電中性。陽離子→陰極、陰離子→陽極。電子只走導線、不進鹽橋。"],
+ ["電池","鹽橋不能用什麼？","非電解質（乙醇）不行；會與溶液反應／沉澱的不行（如 Ag⁺ 電池不能用 KCl，會生 AgCl）。"],
+ ["電位","標準狀態與 SHE？","25°C、1 M、1 bar。標準氫電極：Pt 浸 1 M H⁺、通 1 bar H₂，2H⁺+2e⁻→H₂，E°=0 V。"],
+ ["電位","必背電位值？","Ag⁺+0.80、Fe³⁺/Fe²⁺+0.77、Cu²⁺+0.34、H⁺0.00、Pb²⁺−0.13、Fe²⁺−0.44、Zn²⁺−0.76、Al³⁺−1.66、Mg²⁺−2.38（皆還原電位）。"],
+ ["電位","電位計算三規則？","逆寫異號；係數乘 n 電位不變；ΔE°=陰極還原電位−陽極還原電位。相加成半反應要用 nE 加權。"],
+ ["電位","ΔE° 正負與大小的意義？","ΔE°>0 自發、<0 非自發；越大 K 越大但速率未必快；沒電時 ΔE=0（平衡）。"],
+ ["電位","稀釋鋅銅電池哪邊電壓變大？","稀釋陽極 Zn²⁺（生成物）→電壓變大；稀釋陰極 Cu²⁺（反應物）→電壓變小。電極面積不影響電壓。"],
+ ["商用電池","碳鋅 vs 鹼性電池？","同1.5V、Zn陽極、石墨陰極。碳鋅 NH₄Cl 酸性、有 H₂ 極化；鹼性 KOH、無氣體、電壓穩、KOH 總量不消耗。"],
+ ["商用電池","鉛蓄電池放電的變化？","Pb(−)/PbO₂(+)/稀硫酸，2V/顆。放電兩極都生 PbSO₄ 增重、密度降、pH 升；充電相反。ΔE°=2.03V。"],
+ ["商用電池","鋰電池放電時 Li⁺ 往哪走？","陽極 LiₓC₆ 釋出 Li⁺，經隔離膜移向陰極 Li₍₁₋ₓ₎CoO₂；電子走外線路。3.7V、無記憶效應。"],
+ ["商用電池","氫氧燃料電池？","鹼性：陽極 H₂+2OH⁻→2H₂O+2e⁻；陰極 O₂+2H₂O+4e⁻→4OH⁻；全反應 2H₂+O₂→2H₂O，1.23V，效率約83%。"],
+ ["電解","電池 vs 電解的正負極？","陽極永遠氧化、陰極永遠還原。電池：陽極−、陰極+。電解：陽極+（接電源正極）、陰極−。"],
+ ["電解","水溶液電解陽極判斷？","活性電極先溶解；惰性電極看陰離子：OH⁻、I⁻、Br⁻、濃Cl⁻先氧化；F⁻、稀Cl⁻、NO₃⁻、SO₄²⁻、CO₃²⁻則水氧化產 O₂。"],
+ ["電解","水溶液電解陰極判斷？","Cu²⁺、H⁺、Ag⁺、Hg²⁺、Zn²⁺、Cr³⁺先還原；1A、2A、Al³⁺、Mn²⁺則水還原產 H₂+OH⁻。"],
+ ["電解","濃／稀食鹽水電解差別？","濃：陽極 Cl₂、陰極 H₂+NaOH（鹼氯工業，用陽離子交換膜防 Cl₂+OH⁻ 反應）。稀：陽極 O₂，約等於電解水。"],
+ ["法拉第","法拉第定律公式？","Q=It（t 用秒）；n電子=Q/96500；w=MQ/(x·96500)。1F=96500 C/mol 電子。"],
+ ["應用","霍爾法製鋁重點？","電解熔融 Al₂O₃；冰晶石 Na₃AlF₆ 降熔點 2050→約1000°C；石墨陽極被 O₂ 消耗需更換；1 mol Al 需 3F。"],
+ ["應用","電解精煉銅？","粗銅陽極（+）溶解、純銅陰極（−）析出、含 Cu²⁺ 電解液；Ag/Au/Pt 不氧化成陽極泥。"],
+ ["應用","電鍍接法口訣？","被鍍物接陰極（−，還原析出）；鍍金屬接陽極（+，氧化補充）；電解液含鍍金屬離子。銀鏡反應是化學電鍍。"],
+ ["應用","馬口鐵 vs 白鐵？","馬口鐵鍍 Sn（氧化電位0.14<Fe0.44）：破了鐵鏽更快。白鐵鍍 Zn（0.76>Fe）：破了鋅先鏽、陰極防護保護鐵。"]
+];
+
+/* ================= 資料：標記題（僅鉛筆／藍筆標記者） ================= */
+const QUIZ=[
+{src:"單元練習・多選（星號進階題）",type:"multi",
+ title:"燃料電池的能量轉換效率",
+ stem:"燃料電池能量轉換的最大可能效率為 W/ΔH°，其中 ΔH° 是燃料的莫耳燃燒熱。已知氫-氧與甲烷的莫耳燃燒熱分別是 −286 kJ/mol 與 −890 kJ/mol，則下列有關氫-氧與甲烷燃料電池的能量轉換與其效率的敘述，哪些是正確的？",
+ options:[
+  ["A","燃料電池的能量轉換效率比傳統發電機高","正確：直接化學能→電能，不經熱能，效率高於傳統火力發電。"],
+  ["B","氫-氧燃料電池的最大可能效率為 83%","正確：課本數據，氫氧燃料電池理論效率約 83%。"],
+  ["C","甲烷燃料電池的最大可能效率為 92%","正確：甲烷燃燒熱大、可用功比例高，最大可能效率約 92%。"],
+  ["D","兩種燃料電池的最大可能效率均超過 90%","錯誤：氫-氧只有 83%，未超過 90%。"],
+  ["E","氫氣的熱值（kJ/g）比甲烷高","正確：氫 286/2=143 kJ/g；甲烷 890/16≈55.6 kJ/g。每克氫放熱多得多。"]],
+ answer:["A","B","C","E"],
+ explain:"關鍵分清楚「每莫耳」與「每克」：甲烷每莫耳燃燒熱大、效率 92% 較高；但換成每克，氫的熱值遠勝甲烷。"},
+
+{src:"非選題 1（圈選，手寫已核對）",type:"single",
+ title:"由標準還原電位算 ΔE° 並判斷自發性",
+ stem:"已知：① A²⁺(aq) + 2e⁻ → A(s)，E° = −1.27 V；② B⁺(aq) + e⁻ → B(s)，E° = 0.80 V。反應 A(s) + 2B⁺(aq) → A²⁺(aq) + 2B(s) 的標準電位差 ΔE° 與自發性為何？",
+ options:[
+  ["A","ΔE° = 2.07 V，自發反應","正確：A 被氧化是陽極、B⁺ 被還原是陰極，ΔE°=0.80−(−1.27)=2.07 V>0，自發。"],
+  ["B","ΔE° = 2.07 V，非自發反應","電位算對，但 ΔE°>0 是自發，不是非自發。"],
+  ["C","ΔE° = 0.33 V，自發反應","錯誤算法：係數 2 不能乘進電位。B⁺ 還原電位仍是 0.80 V，不是 1.60 V。"],
+  ["D","ΔE° = −2.07 V，非自發反應","正負弄反：陰極還原電位（0.80）減陽極還原電位（−1.27）是正的。"]],
+ answer:["A"],
+ explain:"你的手寫答案 ΔE°=1.27+0.8=2.07 V、自發，完全正確。記住：係數同乘不改變電位。"},
+
+{src:"單元練習・單選 11（C 打勾，A/B 有手寫訂正）",type:"single",
+ title:"鋅銅電池的電位差",
+ stem:"下列關於鋅銅電池的電位差，何者敘述正確？（Zn + Cu²⁺ → Zn²⁺ + Cu）",
+ options:[
+  ["A","加水稀釋硫酸鋅溶液，對於電池電位差沒有影響","錯誤：稀釋陽極生成物 Zn²⁺，反應更想往右，電壓變大。你手寫的「變大」正確。"],
+  ["B","加水稀釋硫酸銅溶液，對於電池電位差沒有影響","錯誤：稀釋陰極反應物 Cu²⁺，反應往右意願下降，電壓變小。你手寫的「變小」正確。"],
+  ["C","溫度升高，可使電池電位差下降","正確：溫度改變會改變電位（此反應 ΔE 隨溫度上升而下降）。"],
+  ["D","使用更大片的銅片，可使電池電位差增大","錯誤：電極面積只影響電流／速率，不影響電壓。"],
+  ["E","使用更大片的鋅片，可使電池電位差增大","錯誤：同上，面積不影響電位差。"]],
+ answer:["C"],
+ explain:"口訣：稀釋「生成物那邊」電壓升、稀釋「反應物那邊」電壓降；面積、鹽橋粗細都不影響電壓。"},
+
+{src:"多選題 1（圈選）",type:"multi",
+ title:"化學電池的敘述",
+ stem:"下列有關化學電池的敘述，哪些正確？",
+ options:[
+  ["A","化學電池是利用氧化還原反應來產生電流的裝置","正確：自發性氧化還原、化學能→電能。"],
+  ["B","鉛蓄電池是一種可充電的電池","正確：二次電池，可重複充放電。"],
+  ["C","在鋅銅電池中，以銅棒為電極的是負極","錯誤：銅是陰極、正極（+）；鋅才是負極。"],
+  ["D","兩個乾電池並聯使用，可得幾近兩倍的較高電壓","錯誤：串聯才加電壓；並聯電壓不變、供電時間變長。"],
+  ["E","鉛蓄電池中的鉛極，不管在放電或充電，都扮演負極的角色","正確：Pb 極永遠負極、PbO₂ 極永遠正極；充放電變的是陰陽極，不是正負極。"]],
+ answer:["A","B","E"],
+ explain:"E 是好陷阱：充電時 Pb 極變陰極、PbO₂ 極變陽極，但正負極身分不變。"},
+
+{src:"單元練習・單選 8（打勾題，E 被勾選）",type:"single",
+ title:"鋅銅電池敘述判斷（注意 E 的陷阱）",
+ stem:"已知 Cu²⁺(aq) + 2e⁻ → Cu(s)，E° = 0.34 V；Zn²⁺(aq) + 2e⁻ → Zn(s)，E° = −0.76 V。關於鋅銅電池，下列敘述何者正確？",
+ options:[
+  ["A","放電時電子由 Cu(s) 流出，經由外線路到達 Zn(s)","錯誤：電子由鋅（陽極）流出、經導線到銅（陰極），方向相反。"],
+  ["B","放電時 Cu²⁺(aq) 發生氧化反應","錯誤：Cu²⁺ 得電子被還原成 Cu，是還原反應。"],
+  ["C","鹽橋可使用 KCl(aq)","正確：KCl 是電解質且不與 Zn²⁺、Cu²⁺ 反應，可作鹽橋。"],
+  ["D","放電時，電子由陽極出發，經由鹽橋流入陰極","錯誤：鹽橋裡移動的是離子（陽離子→陰極、陰離子→陽極），電子只走導線。"],
+  ["E","在電化學標準狀態下組裝鋅銅電池，電池電壓的實測值為 1.10 V","錯誤（你勾的這項是陷阱）：1.10 V 是理論值，實測因內電阻等略小於 1.10 V。"]],
+ answer:["C"],
+ explain:"手寫核對：你勾的 E 是本題陷阱——「理論值 1.10 V」≠「實測值 1.10 V」。正確答案只有 C。"},
+
+{src:"立即動手 6＋練習 6（被劃掉：考前最後再看）",type:"single",
+ title:"用 ΔE° 判斷自發性（金與氯氣／鈉與水）",
+ stem:"(1) Au(s) → Au³⁺ + 3e⁻，氧化電位 E° = −1.42 V；2Cl⁻ → Cl₂ + 2e⁻，氧化電位 E° = −1.36 V。2Au + 3Cl₂ → 2Au³⁺ + 6Cl⁻ 的 ΔE° 與自發性？(2) Na⁺ + e⁻ → Na，E° = −2.71 V；2H₂O + 2e⁻ → H₂ + 2OH⁻，E° = −0.83 V。2Na + 2H₂O → H₂ + 2Na⁺ + 2OH⁻ 的 ΔE° 與自發性？",
+ options:[
+  ["A","(1) ΔE° = −0.06 V 非自發（不生成 AuCl₃）；(2) ΔE° = 1.88 V 自發","正確：(1) 陰極 Cl₂ 還原電位 +1.36、陽極 Au 還原電位 +1.42，ΔE°=1.36−1.42=−0.06 V；(2) ΔE°=−0.83−(−2.71)=1.88 V。"],
+  ["B","(1) ΔE° = 0.06 V 自發；(2) ΔE° = 1.88 V 自發","(1) 正負弄反：Au 的還原電位（+1.42）比 Cl₂（+1.36）大，Cl₂ 氧化不了 Au。"],
+  ["C","(1) ΔE° = −0.06 V 非自發；(2) ΔE° = −1.88 V 非自發","(2) 弄反：Na 是強還原劑，與水反應 ΔE° 為正、自發（實際還很劇烈）。"],
+  ["D","(1) ΔE° = 2.78 V 自發；(2) ΔE° = 3.54 V 自發","錯誤：把氧化電位直接相加了。要先統一成還原電位再相減。"]],
+ answer:["A"],
+ explain:"這兩題被你劃掉，考前最後再看即可。方法：全部換成還原電位，ΔE°=陰極−陽極；>0 自發、<0 非自發。"},
+
+{src:"單元練習（電解）・單選 6（C 打勾）",type:"single",
+ title:"法拉第定律：電鍍鎳所需電量",
+ stem:"某生做電化學實驗，通直流電於硫酸鎳（NiSO₄）溶液，欲於陰極電鍍析出 1.475 克的鎳（Ni = 59），需通多少庫侖的電量？",
+ options:[
+  ["A","19300","太大了：這是 0.2 mol 電子的電量。先算鎳莫耳數再乘價數。"],
+  ["B","9650","這是 0.1 mol 電子。Ni²⁺ 還原需 2 電子，別漏乘、也別多乘。"],
+  ["C","4825","正確：1.475/59=0.025 mol Ni，需 0.05 mol 電子，Q=0.05×96500=4825 C。"],
+  ["D","2413","這是只算 1 電子的結果（0.025×96500）。Ni²⁺+2e⁻→Ni，要乘 2。"],
+  ["E","1211.5","太小，莫耳數或電子數算錯了。"]],
+ answer:["C"],
+ explain:"你的手寫計算正確。流程：克→莫耳（÷59）→電子莫耳（×2）→庫侖（×96500）。"},
+
+{src:"單元練習（電解）・單選 7（手寫計算）",type:"single",
+ title:"法拉第定律：由析出量反推氧化數",
+ stem:"以 10 安培電流電解一熔融鉻鹽 96.5 分鐘，在陰極獲得 15.6 克的金屬鉻，則此鉻鹽中鉻的氧化數為下列何者？（Cr = 52.0）",
+ options:[
+  ["A","+2","正確：Q=10×96.5×60=57900 C=0.6 mol 電子；Cr=15.6/52=0.3 mol；電子:Cr=2:1，故 Cr²⁺，氧化數+2。"],
+  ["B","+3","若是+3，0.6 mol 電子只能析出 0.2 mol（10.4 克），與題目不符。"],
+  ["C","+4","若是+4，只能析出 0.15 mol（7.8 克）。"],
+  ["D","+5","電子需求更高，析出量更少，不符。"],
+  ["E","+6","不符。注意時間要換成秒：96.5 分鐘×60。"]],
+ answer:["A"],
+ explain:"你的手寫計算正確（0.6 : 0.3 = 2 : 1）。反推題就三步：Q→電子莫耳、質量→產物莫耳、比值=價數。"},
+
+{src:"單元練習（電解）・單選 2（C 打勾，「陽極」圈選）",type:"single",
+ title:"電解水溶液的陽極產物",
+ stem:"電解下列各 1.0 M 溶液，何者在陽極的產物和其他四者不同？",
+ options:[
+  ["A","H₂SO₄(aq)","陽極：SO₄²⁻ 不被氧化，水被氧化產 O₂。"],
+  ["B","NaOH(aq)","陽極：OH⁻ 被氧化產 O₂。"],
+  ["C","NaBr(aq)","正確（不同者）：Br⁻ 氧化電位大於水，陽極產 Br₂，不是 O₂。"],
+  ["D","Na₂CO₃(aq)","陽極：CO₃²⁻ 不被氧化，水被氧化產 O₂。"],
+  ["E","KNO₃(aq)","陽極：NO₃⁻ 不被氧化，水被氧化產 O₂。"]],
+ answer:["C"],
+ explain:"陽極判斷：OH⁻、I⁻、Br⁻、濃 Cl⁻ 先被氧化；含氧酸根（SO₄²⁻、NO₃⁻、CO₃²⁻）不氧化，改氧化水產 O₂。"},
+
+{src:"練習 3 填空（打勾）",type:"fill",
+ title:"鹼氯工業填空",
+ stem:"濃食鹽水的電解是一項重要的化學工業，俗稱（1）工業。食鹽水電解時，由於水的標準還原電位比鈉離子的標準還原電位（2），結果在陰極產生（3）氣體和氫氧化鈉溶液。工廠電解裝置用陽離子交換膜的目的是為了防止陰極的氫氧化鈉與陽極產生的（4）氣體發生反應：（5），因此而減低 NaOH 的產率。",
+ blanks:[
+  {label:"（1）",choices:["鹼氯","氯鹼製鈉","當士","霍爾"],answer:"鹼氯",why:"電解濃食鹽水製 NaOH 與 Cl₂，稱鹼氯工業。"},
+  {label:"（2）",choices:["高於","低於","等於"],answer:"高於",why:"水 −0.83 V > Na⁺ −2.71 V，水先被還原，所以陰極不析出鈉。"},
+  {label:"（3）",choices:["氫","氧","氯","鈉蒸氣"],answer:"氫",why:"陰極：2H₂O+2e⁻→H₂+2OH⁻，產氫氣與 NaOH。"},
+  {label:"（4）",choices:["氯","氫","氧"],answer:"氯",why:"陽極產 Cl₂，會與 OH⁻ 反應降低 NaOH 產率。"},
+  {label:"（5）",choices:["Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O","Cl₂ + H₂O → HCl + HClO","2NaOH + Cl₂ → 2NaCl + H₂O + ½O₂"],answer:"Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O",why:"Cl₂ 與 OH⁻ 的自身氧化還原：Cl 0→−1 與 +1。陽離子交換膜就是要擋住這個反應。"}],
+ explain:"鹼氯三寶：陽極 Cl₂、陰極 H₂＋NaOH；膜只讓 Na⁺ 通過，擋 Cl₂ 與 OH⁻ 相遇。"},
+
+{src:"多選題 2（圈選）",type:"multi",
+ title:"鋅銅電池的多選判斷",
+ stem:"鋅銅電池的反應可表示為 Cu²⁺(aq) + Zn(s) → Cu(s) + Zn²⁺(aq)，ΔE° = 1.1 伏特。下列有關此電池的敘述，哪些正確？",
+ options:[
+  ["A","鹽橋的功用在聯結二極間的電路","正確：鹽橋溝通內電路並保持電中性。"],
+  ["B","陽極可析出銅","錯誤：銅在陰極（銅片）析出；陽極鋅溶解。"],
+  ["C","電池用完時，電位差為 0 伏特","正確：沒電=達平衡，ΔE=0。"],
+  ["D","電池用完時，氧化還原反應達到平衡","正確：正逆反應速率相等，淨反應停止。"],
+  ["E","Cu²⁺ + 2e⁻ → Cu，E° = 0.34 伏特，所以 2Cu²⁺ + 4e⁻ → 2Cu，E° = 0.68 伏特","錯誤：係數同乘電位不變，仍是 0.34 V。"]],
+ answer:["A","C","D"],
+ explain:"E 是電位計算第一陷阱：電位是傾向、不是能量，係數乘幾倍都不變。"},
+
+{src:"多選題 3（圈選）",type:"multi",
+ title:"碳鋅乾電池放電時誰獲得電子",
+ stem:"附圖是碳鋅乾電池的剖面圖（正極碳棒、負極鋅片、氯化銨／氯化鋅／二氧化錳混合物）。當這種乾電池放電時，下列哪些物質獲得電子？",
+ options:[
+  ["A","鋅","錯誤：鋅失電子被氧化（Zn→Zn²⁺+2e⁻），是還原劑。"],
+  ["B","碳棒","錯誤：碳棒是惰性電極，只傳導電子，本身不獲得電子反應。"],
+  ["C","氯化銨","正確：NH₄⁺ 獲得電子：2NH₄⁺+2e⁻→2NH₃+H₂。"],
+  ["D","氯化鋅","錯誤：ZnCl₂ 的角色是吸收 NH₃ 生成 Zn(NH₃)₂Cl₂，不是得電子者。"],
+  ["E","二氧化錳","正確：MnO₂ 獲得電子（去極化）：2MnO₂+H₂→Mn₂O₃+H₂O，Mn 由+4→+3。"]],
+ answer:["C","E"],
+ explain:"陰極得電子的是 NH₄⁺ 與 MnO₂；碳棒只是導體、ZnCl₂ 只是吸收氨，這兩個「配角」最容易誤選。"}
+];
+
+/* ================= 資料：陷阱與計畫 ================= */
+const TRAPS=[
+ ["正負極會翻、陰陽極不會","陽極永遠氧化、陰極永遠還原。電池陽極是負極，電解陽極是正極。先分電池／電解，再談正負。"],
+ ["氧化劑／還原劑講反","氧化劑自己被還原（得電子、氧化數下降）；還原劑自己被氧化。名字是「對別人做的事」。"],
+ ["MnO₄⁻ 電子數看環境","酸性得5、中性得3、鹼性得1。題目沒給環境時通常預設酸性，但看到中性／鹼性要立刻換。"],
+ ["係數乘進電位","半反應係數同乘 n，E° 不變。2Cu²⁺+4e⁻→2Cu 的 E° 仍是 0.34 V，不是 0.68 V。"],
+ ["理論電壓≠實測電壓","鋅銅電池理論 1.10 V，實測因內電阻略小。選項寫「實測值為 1.10 V」就是錯的（標記題 Q8）。"],
+ ["電子走鹽橋","電子只走導線；鹽橋移動的是離子：陽離子→陰極、陰離子→陽極。"],
+ ["面積影響電壓","電極面積、鹽橋粗細只影響電流／速率，不影響電位差。"],
+ ["稀釋方向弄反","稀釋陽極生成物（Zn²⁺）電壓升；稀釋陰極反應物（Cu²⁺）電壓降。用勒沙特列想反應往哪邊。"],
+ ["濃稀食鹽水","濃 NaCl 陽極產 Cl₂；稀 NaCl 陽極產 O₂（約電解水）。Cl⁻ 濃度是分水嶺。"],
+ ["水溶液電解忘記水","兩極都要和水競爭：1A、2A、Al³⁺、Mn²⁺ 在陰極輸給水（產 H₂）；含氧酸根在陽極輸給水（產 O₂）。"],
+ ["法拉第時間單位","t 要用秒。96.5 分鐘 = 96.5×60 秒，漏乘 60 整題報銷。"],
+ ["滴定電子數 a、b","先查電子數再套 CVa=CVb。S₂O₃²⁻ 遇 I₂ 失1、遇 Cl₂ 失8，別用錯場合。"],
+ ["碘滴定終點顏色","直接法無色→藍；間接法藍→無色。方向相反，背反就全錯。"],
+ ["鉛蓄電池正負極","Pb 極永遠負極、PbO₂ 極永遠正極；充電變的是陰陽極。放電兩極都增重、密度降。"],
+ ["串聯 vs 並聯","串聯加電壓（汽車電瓶 6 顆 2V 串成 12V）；並聯電壓不變、時間變長。"],
+ ["馬口鐵破了更慘","鍍錫（Sn 氧化電位小於 Fe）破裂後鐵鏽更快；鍍鋅（Zn 大於 Fe）破裂後鋅犧牲保護鐵。"],
+ ["電鍍接反","被鍍物接陰極（負極）、鍍金屬接陽極（正極）。精煉銅：粗銅陽極、純銅陰極。"],
+ ["自身氧化還原的逆反應","歧化逆反應不算歧化。5I⁻+IO₃⁻→3I₂ 不是自身氧化還原。"],
+ ["平均氧化數是分數","KO₂ 的 O −1/2、丙酮碳平均 −4/3 都正常；個別氧化數才必為整數。"],
+ ["ΔE° 大≠反應快","ΔE° 大只代表 K 大、趨勢強，速率由活化能決定，不一定快。"]
+];
+
+const PLAN=[
+ {title:"今晚（12/25）打地基",items:[
+   "筆記 1-1.1～1-1.3：氧化數優先度、最大值／最小值判斷，默寫一遍",
+   "背電子數字典：MnO₄⁻ 酸5中3鹼1、Cr₂O₇²⁻ 6、S₂O₃²⁻ 1／8",
+   "平衡例題自己算一次：5Fe²⁺+MnO₄⁻+8H⁺→…（氧化數法＋半反應法各一遍）",
+   "閃卡跑一輪，把「還不熟」標出來",
+   "標記題先做一輪，錯題本留著明天看"]},
+ {title:"明天（12/26）練計算與背表",items:[
+   "滴定：CVa=CVb 練 3 題（過錳酸鉀、直接碘、間接碘各一）",
+   "電位：ΔE° 計算＋稀釋升降＋係數不變，電位表必背值默寫",
+   "商用電池比較表：碳鋅／鹼性／鉛蓄／鋰／燃料電池各背電極、電解液、電壓、特點",
+   "電解判斷表默寫：陽極陰離子、陰極陽離子與水的競爭",
+   "法拉第練 3 題（注意 t 換秒）；霍爾法、鹼氯、精煉銅、電鍍、防鏽各看一遍",
+   "錯題本重做＋閃卡只看不熟的"]},
+ {title:"考前早上（12/27）只看速記",items:[
+   "一頁速記從頭掃到尾（或列印帶著看）",
+   "易錯陷阱清單掃一遍，特別是正負極、係數電位、實測電壓",
+   "標記題錯題快速重看答案與理由",
+   "默念主線：失電子→氧化數↑→還原劑→陽極；得電子→氧化數↓→氧化劑→陰極"]}
+];
+
+const OXIDATION=[
+ ["KMnO₄（Mn）","Mn 氧化數 +7","K(+1)+Mn+4×O(−2)=0 → Mn=+7。最大值，只能當氧化劑；酸性得5電子→Mn²⁺。"],
+ ["K₂Cr₂O₇（Cr）","Cr 氧化數 +6","2K(+1)+2Cr+7O(−2)=0 → Cr=+6。最大值；酸性每分子得6電子→2Cr³⁺。"],
+ ["MnO₂（Mn）","Mn 氧化數 +4","Mn+2×(−2)=0 → +4。中性 KMnO₄ 還原產物。"],
+ ["H₂O₂（O）","O 氧化數 −1","過氧化物：2H(+1)+2O=0 → O=−1。中間值，可當氧化劑也可當還原劑。"],
+ ["KO₂（O）","O 平均氧化數 −1/2","超氧化物：K(+1)+2O=0 → O=−1/2（平均值）。"],
+ ["OF₂（O）","O 氧化數 +2","F 必為−1：O+2×(−1)=0 → O=+2。氧少數為正的例子。"],
+ ["NH₃（N）","N 氧化數 −3","N+3×(+1)=0 → −3。15族最小值，不能當氧化劑。"],
+ ["HNO₃（N）","N 氧化數 +5","H(+1)+N+3×(−2)=0 → +5。最大值，不能當還原劑；濃得1、稀得3電子。"],
+ ["H₂SO₄（S）","S 氧化數 +6","2(+1)+S+4×(−2)=0 → +6。最大值；濃硫酸得2電子→SO₂（S+4）。"],
+ ["NaH（H）","H 氧化數 −1","金屬氫化物：Na(+1)+H=0 → H=−1。"],
+ ["C₂O₄²⁻（C）","C 氧化數 +3","2C+4×(−2)=−2 → C=+3。氧化成 CO₂（+4）每顆失1、共失2電子。"],
+ ["S₂O₃²⁻（S）","S 平均氧化數 +2","2S+3×(−2)=−2 → S 平均+2。遇 I₂ 失1電子、遇 Cl₂ 失8電子。"],
+ ["SO₃²⁻（S）","S 氧化數 +4","S+3×(−2)=−2 → +4。氧化成 SO₄²⁻（+6）失2電子。"],
+ ["Fe²⁺／Fe³⁺（Fe）","氧化數 +2／+3","單原子離子氧化數=電荷。Fe²⁺ 失1電子變 Fe³⁺。"],
+ ["CrO₄²⁻（Cr）","Cr 氧化數 +6","Cr+4×(−2)=−2 → +6（黃色鉻酸根）。"],
+ ["ClO⁻（Cl）","Cl 氧化數 +1","Cl+(−2)=−1 → +1。鹼氯工業副反應產物。"],
+ ["IO₃⁻（I）","I 氧化數 +5","I+3×(−2)=−1 → +5。I₂ 歧化產物之一。"],
+ ["PbO₂（Pb）","Pb 氧化數 +4","Pb+2×(−2)=0 → +4。鉛蓄電池正極，放電被還原成 PbSO₄（Pb+2）。"],
+ ["Al₂O₃（Al）","Al 氧化數 +3","2Al+3×(−2)=0 → +3。霍爾法原料。"],
+ ["C₃H₆O 丙酮（C）","平均 −4/3；個別 −3、+2、−3","3C+6(+1)+(−2)=0 → 平均−4/3。兩端 CH₃ 碳−3、羰基碳+2。"]
+];
+
+const CHAPTERS=[
+ ["1-1","氧化數與氧化還原","定義、優先度、個別／平均、氧化劑還原劑、強度與活性序","n11"],
+ ["1-1.4","反應式平衡","電子數字典、氧化數法、半反應法","n15"],
+ ["1-2","氧化還原滴定","CVa=CVb、過錳酸鉀、直接／間接碘滴定","n21"],
+ ["1-3","電化電池與電位","鋅銅電池、鹽橋、SHE、ΔE° 計算與非標準狀態","n31"],
+ ["1-3.3","商用電池","碳鋅、鹼性、鉛蓄、鋰、燃料電池","n34"],
+ ["1-4","電解與電鍍","產物判斷、法拉第、霍爾法、鹼氯、精煉銅、電鍍防鏽","n41"]
+];
+
+/* ================= 導覽 ================= */
+const PAGES=[
+ ["home","首頁","M3 11 12 3l9 8M5 10v10h5v-6h4v6h5V10"],
+ ["notes","筆記","M5 3h14v18H5zM9 8h6M9 12h6M9 16h4"],
+ ["cards","閃卡","M4 6h13v13H4zM8 3h13v13"],
+ ["calc","計算","M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"],
+ ["pot","電位表","M4 5h16M4 10h16M4 15h16M4 20h16"],
+ ["quiz","標記題","M9 11l3 3 8-8M5 5h9M5 12h4M5 19h14"],
+ ["traps","陷阱","M12 3 2 20h20zM12 10v5M12 18h.01"],
+ ["sprint","衝刺","M5 21V4h11l-2 4 2 4H5"]
+];
+function goPage(id,anchor){
+  $$("section.page").forEach(s=>s.classList.toggle("active",s.id==="sec-"+id));
+  $$("#mainNav button").forEach(b=>b.classList.toggle("active",b.dataset.go===id));
+  $$("#bottomNav button").forEach(b=>b.classList.toggle("active",b.dataset.go===id));
+  if(anchor){
+    const el=document.getElementById(anchor);
+    if(el){ if(el.tagName==="DETAILS") el.open=true;
+      setTimeout(()=>el.scrollIntoView({behavior:"smooth",block:"start"}),60); return; }
+  }
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+$("#mainNav").innerHTML=PAGES.map(p=>`<button data-go="${p[0]}">${p[1]}</button>`).join("");
+$("#bottomNav").innerHTML=PAGES.filter(p=>["home","notes","cards","quiz","sprint"].includes(p[0]))
+  .map(p=>`<button data-go="${p[0]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="${p[2]}"/></svg>${p[1]}</button>`).join("");
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-go]"); if(!b) return;
+  goPage(b.dataset.go,b.dataset.anchor||null);
+});
+
+/* 倒數（考試 2026-12-27） */
+(function(){
+  const exam=new Date("2026-12-27T08:00:00+08:00"), now=new Date();
+  const days=Math.ceil((new Date(exam.toDateString())-new Date(now.toDateString()))/86400000);
+  $("#countdown").innerHTML = days>0 ? `期末考 <b>${days}</b> 天後（12/27）`
+    : days===0 ? "今天期末考，加油" : "期末考已結束";
+})();
+
+/* 主題與字體 */
+function applyTheme(t){document.documentElement.dataset.theme=t;store.set("theme",t);
+  $("#themeBtn").textContent=t==="dark"?"淺色":"深色";}
+applyTheme(store.get("theme","light"));
+$("#themeBtn").onclick=()=>applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
+const FS=[15,16,18,20]; let fsIdx=store.get("fsIdx",1);
+function applyFs(){document.documentElement.style.setProperty("--fs",FS[fsIdx]+"px");
+  $("#fontBtn").textContent="字體 "+"ABCD"[fsIdx];store.set("fsIdx",fsIdx);}
+applyFs();
+$("#fontBtn").onclick=()=>{fsIdx=(fsIdx+1)%FS.length;applyFs();};
+
+/* 首頁統計與章節地圖 */
+$("#statNotes").textContent=$$(".note-block").length;
+$("#statCards").textContent=FLASHCARDS.length;
+$("#statPot").textContent=POTENTIALS.length;
+$$(".quizCount").forEach(e=>e.textContent=QUIZ.length);
+$("#chapMap").innerHTML=CHAPTERS.map(c=>
+ `<button class="card chap" data-go="notes" data-anchor="${c[3]}"><span class="tag">${c[0]}</span>
+  <h3>${c[1]}</h3><p>${c[2]}</p></button>`).join("");
+
+/* ================= 筆記搜尋 ================= */
+const noteBlocks=$$(".note-block");
+noteBlocks.forEach(b=>b.dataset.orig=b.innerHTML);
+function highlight(html,q){
+  if(!q) return html;
+  const esc=q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+  const re=new RegExp("("+esc+")","gi");
+  return html.split(/(<[^>]+>)/g).map(part=>part.startsWith("<")?part:part.replace(re,"<mark>$1</mark>")).join("");
+}
+function searchNotes(){
+  const q=$("#noteSearch").value.trim();
+  let hits=0;
+  noteBlocks.forEach(b=>{
+    b.innerHTML=b.dataset.orig;
+    if(!q){b.style.display="";return;}
+    const match=b.textContent.toLowerCase().includes(q.toLowerCase());
+    b.style.display=match?"":"none";
+    if(match){hits++;b.open=true;b.innerHTML=highlight(b.dataset.orig,q);}
+  });
+  $("#noteEmpty").classList.toggle("show",!!q&&hits===0);
+}
+$("#noteSearch").addEventListener("input",searchNotes);
+$("#clearSearch").onclick=()=>{$("#noteSearch").value="";searchNotes();$("#noteSearch").focus();};
+$("#expandAll").onclick=()=>noteBlocks.forEach(b=>{if(b.style.display!=="none")b.open=true;});
+$("#collapseAll").onclick=()=>noteBlocks.forEach(b=>b.open=false);
+
+/* ================= 閃卡 ================= */
+let fcState=store.get("fc",{});           // index -> "know"|"dont"
+let fcOrder=FLASHCARDS.map((_,i)=>i), fcPos=0, fcOnlyUnknown=false;
+function fcList(){return fcOnlyUnknown?fcOrder.filter(i=>fcState[i]!=="know"):fcOrder;}
+function fcRender(){
+  const list=fcList();
+  const unknown=FLASHCARDS.filter((_,i)=>fcState[i]!=="know").length;
+  $("#fcUnknownCount").textContent=unknown;
+  const know=FLASHCARDS.filter((_,i)=>fcState[i]==="know").length;
+  $("#fcSummary").textContent=`已會 ${know} / ${FLASHCARDS.length} 張`+(fcOnlyUnknown?"（目前只看不熟的）":"");
+  if(!list.length){
+    $("#fcCatF").textContent="完成";$("#fcQ").textContent="不熟的都清完了，太強了";
+    $("#fcCatB").textContent="完成";$("#fcA").textContent="切回全部閃卡再複習一輪，或去做標記題。";
+    $("#fcMeta").textContent="0 張";$("#fcProgBar").style.width="100%";return;
+  }
+  fcPos=((fcPos%list.length)+list.length)%list.length;
+  const i=list[fcPos], c=FLASHCARDS[i];
+  $("#fcCard").classList.remove("flipped");
+  $("#fcCatF").textContent=c[0];$("#fcCatB").textContent=c[0];
+  $("#fcQ").textContent=c[1];$("#fcA").textContent=c[2];
+  $("#fcMeta").textContent=`第 ${fcPos+1} / ${list.length} 張`+(fcState[i]==="know"?"・已標記會了":fcState[i]==="dont"?"・已標記不熟":"");
+  $("#fcProgBar").style.width=((fcPos+1)/list.length*100)+"%";
+}
+$("#fcCard").onclick=()=>$("#fcCard").classList.toggle("flipped");
+$("#fcCard").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();$("#fcCard").classList.toggle("flipped");}};
+$("#fcNext").onclick=()=>{fcPos++;fcRender();};
+$("#fcPrev").onclick=()=>{fcPos--;fcRender();};
+function fcMark(v){
+  const list=fcList(); if(!list.length)return;
+  fcState[list[fcPos]]=v; store.set("fc",fcState);
+  if(!fcOnlyUnknown) fcPos++;
+  fcRender(); updateHomeProgress();
+}
+$("#fcKnow").onclick=()=>fcMark("know");
+$("#fcDont").onclick=()=>fcMark("dont");
+$("#fcShuffle").onclick=()=>{
+  for(let i=fcOrder.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[fcOrder[i],fcOrder[j]]=[fcOrder[j],fcOrder[i]];}
+  fcPos=0;fcRender();
+};
+$("#fcOnlyUnknown").onclick=e=>{
+  fcOnlyUnknown=!fcOnlyUnknown;fcPos=0;
+  e.currentTarget.textContent=fcOnlyUnknown?"看全部閃卡":"只看不熟（"+$("#fcUnknownCount").textContent+"）";
+  fcRender();
+};
+$("#fcReset").onclick=()=>{fcState={};store.set("fc",fcState);fcPos=0;fcRender();updateHomeProgress();};
+
+/* ================= 計算機 ================= */
+const num=id=>parseFloat($(id).value);
+const fmt=(v,d=4)=>{if(!isFinite(v))return "—";return parseFloat(v.toFixed(d)).toString();};
+
+/* ΔE° */
+function fillPotSelect(sel,val){
+  sel.innerHTML=POTENTIALS.map((p,i)=>`<option value="${i}">${p[0]}（${p[1].toFixed(2)} V）</option>`).join("")+
+    `<option value="custom">自訂數值（下方輸入）</option>`;
+  const idx=POTENTIALS.findIndex(p=>p[1]===val); sel.value=idx>=0?idx:"custom";
+}
+fillPotSelect($("#deCathodeSel"),0.34); fillPotSelect($("#deAnodeSel"),-0.76);
+function deCalc(){
+  const c=num("#deCathode"),a=num("#deAnode"),d=c-a;
+  $("#deResult").innerHTML=`ΔE° = ${c.toFixed(2)} − (${a.toFixed(2)}) = <b>${d.toFixed(2)} V</b><br>`+
+    (d>0?"ΔE° &gt; 0：<b>自發反應</b>，可組成電池供電。":d<0?"ΔE° &lt; 0：<b>非自發</b>，需外加電壓至少 "+(-d).toFixed(2)+" V 才能電解進行。":"ΔE° = 0：達平衡，電池沒電。");
+}
+$("#deCathodeSel").onchange=e=>{if(e.target.value!=="custom"){$("#deCathode").value=POTENTIALS[e.target.value][1];}deCalc();};
+$("#deAnodeSel").onchange=e=>{if(e.target.value!=="custom"){$("#deAnode").value=POTENTIALS[e.target.value][1];}deCalc();};
+["#deCathode","#deAnode"].forEach(id=>$(id).addEventListener("input",deCalc));
+deCalc();
+
+/* 滴定 */
+function tiCalc(){
+  const u=$("#tiUnknown").value;
+  const Co=num("#tiCox"),Vo=num("#tiVox"),a=num("#tiA"),Cr=num("#tiCred"),Vr=num("#tiVred"),b=num("#tiB");
+  const names={cred:"還原劑濃度 C",cox:"氧化劑濃度 C",vox:"氧化劑體積 V",vred:"還原劑體積 V"};
+  const units={cred:"M",cox:"M",vox:"mL",vred:"mL"};
+  let v;
+  if(u==="cred")v=Co*Vo*a/(Vr*b); else if(u==="cox")v=Cr*Vr*b/(Vo*a);
+  else if(u==="vox")v=Cr*Vr*b/(Co*a); else v=Co*Vo*a/(Cr*b);
+  const eMol=(u==="cox"||u==="vox")?Cr*Vr/1000*b:Co*Vo/1000*a;
+  $("#tiResult").innerHTML=isFinite(v)&&v>0
+    ?`${names[u]} = <b>${fmt(v)} ${units[u]}</b><br><span class="small muted">轉移電子 = ${fmt(eMol,5)} mol（兩邊相等驗算）</span>`
+    :"請輸入有效的正數。";
+}
+["#tiUnknown","#tiCox","#tiVox","#tiA","#tiCred","#tiVred","#tiB"].forEach(id=>$(id).addEventListener("input",tiCalc));
+tiCalc();
+
+/* 法拉第 */
+function faCalc(){
+  const I=num("#faI"),t=num("#faT"),M=num("#faM"),x=num("#faX");
+  const Q=I*t*60, ne=Q/96500, w=M*Q/(x*96500);
+  $("#faResult").innerHTML=(isFinite(Q)&&I>0&&t>0&&M>0&&x>0)
+    ?`Q = ${fmt(I,3)} × ${fmt(t,3)}×60 = <b>${fmt(Q,1)} C</b><br>電子 = ${fmt(ne,4)} mol；產物 = ${fmt(ne/x,4)} mol = <b>${fmt(w,3)} 克</b>`
+    :"請輸入有效的正數。";
+}
+["#faI","#faT","#faM","#faX"].forEach(id=>$(id).addEventListener("input",faCalc));
+faCalc();
+
+/* 氧化數速查 */
+$("#oxSel").innerHTML=OXIDATION.map((o,i)=>`<option value="${i}">${o[0]}</option>`).join("");
+function oxShow(){
+  const o=OXIDATION[$("#oxSel").value];
+  $("#oxResult").innerHTML=`<b>${o[1]}</b><br><span class="small">${o[2]}</span>`;
+}
+$("#oxSel").onchange=oxShow; oxShow();
+
+/* ================= 電位表 ================= */
+let potDesc=true;
+function potRender(){
+  const q=$("#potSearch").value.trim().toLowerCase();
+  let rows=POTENTIALS.map((p,i)=>({eq:p[0],e:p[1],i}))
+    .filter(r=>!q||r.eq.toLowerCase().includes(q));
+  rows.sort((x,y)=>potDesc?y.e-x.e:x.e-y.e);
+  $("#potEmpty").classList.toggle("show",rows.length===0);
+  const max=2.87,min=-3.05;
+  $("#potBody").innerHTML=rows.map(r=>{
+    const pct=((r.e-min)/(max-min)*100).toFixed(1);
+    const color=r.e>=0?"var(--red)":"var(--teal)";
+    return `<tr class="${r.e>=0?"pos":"neg"}"><td>${r.eq}</td><td class="c ev">${r.e.toFixed(2)}</td>
+    <td><div class="pot-bar"><i style="left:0;width:${pct}%;background:${color}"></i></div>
+    <span class="small muted">${r.e>=0.8?"強氧化劑":r.e>=0?"氧化劑":r.e>=-0.83?"還原劑":"強還原劑"}</span></td>
+    <td><button class="mini-btn" data-pot="cathode" data-i="${r.i}">設陰極</button>
+    <button class="mini-btn" data-pot="anode" data-i="${r.i}">設陽極</button></td></tr>`;
+  }).join("");
+}
+$("#potSearch").addEventListener("input",potRender);
+$("#potSort").onclick=e=>{potDesc=!potDesc;e.currentTarget.textContent="排序："+(potDesc?"由大到小":"由小到大");potRender();};
+$("#potBody").addEventListener("click",e=>{
+  const b=e.target.closest("[data-pot]"); if(!b)return;
+  const p=POTENTIALS[b.dataset.i];
+  if(b.dataset.pot==="cathode"){$("#deCathode").value=p[1];$("#deCathodeSel").value=b.dataset.i;}
+  else{$("#deAnode").value=p[1];$("#deAnodeSel").value=b.dataset.i;}
+  deCalc(); goPage("calc");
+});
+potRender();
+
+/* ================= 標記題題庫 ================= */
+let quizState=store.get("quiz",{});   // idx -> {sel:[...], correct:bool}
+let quizOrder=QUIZ.map((_,i)=>i), qPos=0, qSel=new Set(), qChecked=false, qOnlyWrong=false;
+const typeName={single:"單選",multi:"多選",fill:"填空"};
+
+function quizList(){return qOnlyWrong?quizOrder.filter(i=>quizState[i]&&!quizState[i].correct):quizOrder;}
+function quizScore(){
+  const done=Object.keys(quizState).length;
+  const right=Object.values(quizState).filter(s=>s.correct).length;
+  $("#quizScore").textContent=`已作答 ${done} / ${QUIZ.length} 題・答對 ${right} 題`;
+  $("#quizProgBar").style.width=(done/QUIZ.length*100)+"%";
+  const wrong=QUIZ.map((q,i)=>({q,i})).filter(x=>quizState[x.i]&&!quizState[x.i].correct);
+  $("#wrongBook").innerHTML=wrong.length?wrong.map(x=>
+    `<div class="wrong-item"><b>${x.q.title}</b> <span class="muted small">（${x.q.src}）</span>
+     <p class="small" style="margin:.35em 0">${x.q.explain}</p>
+     <button class="btn small ghost" data-retry="${x.i}">重做這題</button></div>`).join("")
+    :`<p class="muted">${done?"目前沒有錯題，繼續保持。":"還沒有錯題紀錄。先做一輪，錯的會自動收進來。"}</p>`;
+}
+function qRender(){
+  const list=quizList();
+  quizScore();
+  if(!list.length){
+    $("#qSrc").textContent="錯題本";$("#qType").textContent="完成";$("#qPos").textContent="";
+    $("#qTitle").textContent="沒有錯題了";
+    $("#qStem").innerHTML="<p>錯題都訂正完了。切回全部題目再跑一輪，或去閃卡複習。</p>";
+    $("#qOptions").innerHTML="";$("#qVerdict").className="verdict";$("#qExplain").innerHTML="";
+    $("#qCheck").style.display="none";return;
+  }
+  qPos=((qPos%list.length)+list.length)%list.length;
+  const qi=list[qPos], q=QUIZ[qi];
+  const prev=quizState[qi];
+  qSel=new Set(prev?prev.sel:[]); qChecked=!!prev;
+  $("#qSrc").textContent=q.src;
+  $("#qType").textContent=typeName[q.type];
+  $("#qPos").textContent=`第 ${qPos+1} / ${list.length} 題`;
+  $("#qTitle").textContent=q.title;
+  $("#qStem").innerHTML=`<p>${q.stem}</p>`;
+  $("#qVerdict").className="verdict";$("#qVerdict").textContent="";
+  $("#qExplain").innerHTML="";
+  if(q.type==="fill"){
+    $("#qOptions").innerHTML=q.blanks.map((bl,bi)=>
+      `<div class="fill-row"><b>${bl.label}</b>
+       <select data-blank="${bi}"><option value="">請選擇</option>
+       ${bl.choices.map(c=>`<option value="${c}" ${prev&&prev.sel[bi]===c?"selected":""}>${c}</option>`).join("")}
+       </select><span class="small muted" data-why="${bi}"></span></div>`).join("");
+    $("#qCheck").style.display="";
+  }else{
+    $("#qOptions").innerHTML=q.options.map(o=>
+      `<button class="opt" data-letter="${o[0]}"><span class="letter">${o[0]}</span>
+       <span class="opt-body">${o[1]}<span class="why">${o[2]}</span></span></button>`).join("");
+    $("#qCheck").style.display=q.type==="multi"?"":"none";
+    $$("#qOptions .opt").forEach(btn=>btn.onclick=()=>{
+      if(qChecked)return;
+      const L=btn.dataset.letter;
+      if(q.type==="single"){qSel=new Set([L]);qCheck();}
+      else{qSel.has(L)?qSel.delete(L):qSel.add(L);btn.classList.toggle("sel");}
+    });
+  }
+  if(prev)qShowResult(qi,false);
+}
+function qCheck(){
+  const list=quizList(); if(!list.length)return;
+  const qi=list[qPos], q=QUIZ[qi];
+  let sel,correct;
+  if(q.type==="fill"){
+    sel=q.blanks.map((_,bi)=>$(`[data-blank="${bi}"]`).value);
+    if(sel.some(v=>!v)){alert("還有空格沒選，先全部選完再檢查。");return;}
+    correct=q.blanks.every((bl,bi)=>sel[bi]===bl.answer);
+  }else{
+    sel=[...qSel].sort();
+    if(!sel.length){alert("先選一個答案再檢查。");return;}
+    correct=JSON.stringify(sel)===JSON.stringify([...q.answer].sort());
+  }
+  quizState[qi]={sel,correct}; store.set("quiz",quizState);
+  qChecked=true; qShowResult(qi,true); quizScore(); updateHomeProgress();
+}
+function qShowResult(qi,announce){
+  const q=QUIZ[qi], st=quizState[qi]; if(!st)return;
+  qChecked=true;
+  const v=$("#qVerdict");
+  v.className="verdict "+(st.correct?"ok":"no");
+  v.textContent=st.correct?"答對了":"答錯了，看下面每個選項的理由，錯題已收進錯題本。";
+  $("#qExplain").innerHTML=`<div class="callout teal"><p><b>解析：</b>${q.explain}</p></div>`;
+  $("#qCheck").style.display="none";
+  if(q.type==="fill"){
+    q.blanks.forEach((bl,bi)=>{
+      const selEl=$(`[data-blank="${bi}"]`), why=$(`[data-why="${bi}"]`);
+      const ok=st.sel[bi]===bl.answer;
+      selEl.style.borderColor=ok?"var(--green)":"var(--red)";
+      why.textContent=(ok?"正確。":"正解："+bl.answer+"。")+bl.why;
+      why.style.color=ok?"var(--green)":"var(--red)";
+    });
+  }else{
+    $$("#qOptions .opt").forEach(btn=>{
+      const L=btn.dataset.letter;
+      btn.classList.add("checked");
+      btn.classList.toggle("sel",st.sel.includes(L)&&!q.answer.includes(L)===false);
+      if(q.answer.includes(L))btn.classList.add("right");
+      else if(st.sel.includes(L))btn.classList.add("wrong");
+      btn.disabled=true;
+    });
+  }
+}
+$("#qCheck").onclick=qCheck;
+$("#qNext").onclick=()=>{qPos++;qRender();};
+$("#qPrev").onclick=()=>{qPos--;qRender();};
+$("#quizShuffle").onclick=()=>{
+  for(let i=quizOrder.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[quizOrder[i],quizOrder[j]]=[quizOrder[j],quizOrder[i]];}
+  qOnlyWrong=false;qPos=0;qRender();
+};
+$("#quizRetryWrong").onclick=()=>{
+  const wrong=QUIZ.map((_,i)=>i).filter(i=>quizState[i]&&!quizState[i].correct);
+  if(!wrong.length){alert("目前沒有錯題。先做一輪題目，錯的會收進錯題本。");return;}
+  wrong.forEach(i=>delete quizState[i]); store.set("quiz",quizState);
+  quizOrder=wrong;qOnlyWrong=false;qPos=0;qRender();
+};
+$("#quizReset").onclick=()=>{
+  quizState={};store.set("quiz",quizState);
+  quizOrder=QUIZ.map((_,i)=>i);qOnlyWrong=false;qPos=0;qRender();updateHomeProgress();
+};
+$("#wrongBook").addEventListener("click",e=>{
+  const b=e.target.closest("[data-retry]"); if(!b)return;
+  const i=+b.dataset.retry;
+  delete quizState[i]; store.set("quiz",quizState);
+  quizOrder=QUIZ.map((_,x)=>x); qOnlyWrong=false; qPos=quizOrder.indexOf(i);
+  goPage("quiz"); qRender();
+});
+
+/* ================= 陷阱／計畫／速記 ================= */
+$("#trapList").innerHTML=TRAPS.map((t,i)=>
+ `<div class="trap"><div class="n">${i+1}</div><div><b>${t[0]}</b><p class="muted">${t[1]}</p></div></div>`).join("");
+
+let chkState=store.get("chk",{});
+$("#planGrid").innerHTML=PLAN.map((g,gi)=>
+ `<div class="card"><h3>${g.title}</h3>${g.items.map((it,ii)=>{
+   const id=gi+"-"+ii;
+   return `<label class="chk ${chkState[id]?"done":""}"><input type="checkbox" data-chk="${id}" ${chkState[id]?"checked":""}><span>${it}</span></label>`;
+ }).join("")}</div>`).join("");
+function chkSummary(){
+  const total=PLAN.reduce((s,g)=>s+g.items.length,0);
+  const done=Object.values(chkState).filter(Boolean).length;
+  $("#chkSummary").textContent=`衝刺清單完成 ${done} / ${total}`;
+}
+$("#planGrid").addEventListener("change",e=>{
+  const id=e.target.dataset.chk; if(!id)return;
+  chkState[id]=e.target.checked; store.set("chk",chkState);
+  e.target.closest(".chk").classList.toggle("done",e.target.checked);
+  chkSummary(); updateHomeProgress();
+});
+chkSummary();
+
+/* 速記表放進衝刺頁；列印時搬到 printArea */
+const cheat=$("#cheatSheet");
+$("#sec-sprint").appendChild(cheat);
+$("#printBtn").onclick=()=>{
+  const pa=$("#printArea");
+  pa.appendChild(cheat); pa.style.display="block";
+  window.print();
+  setTimeout(()=>{$("#sec-sprint").appendChild(cheat);pa.style.display="none";},300);
+};
+window.addEventListener("afterprint",()=>{
+  const pa=$("#printArea");
+  if(cheat.parentNode===pa){$("#sec-sprint").appendChild(cheat);pa.style.display="none";}
+});
+
+/* 首頁進度摘要 */
+function updateHomeProgress(){
+  const know=FLASHCARDS.filter((_,i)=>fcState[i]==="know").length;
+  const done=Object.keys(quizState).length;
+  const right=Object.values(quizState).filter(s=>s.correct).length;
+  const total=PLAN.reduce((s,g)=>s+g.items.length,0);
+  const chk=Object.values(chkState).filter(Boolean).length;
+  $("#progSummary").innerHTML=
+    `閃卡已會 <b>${know}/${FLASHCARDS.length}</b>・標記題作答 <b>${done}/${QUIZ.length}</b>（答對 ${right}）・衝刺清單 <b>${chk}/${total}</b><br>`+
+    (done===QUIZ.length&&right===QUIZ.length?"標記題全對了，去掃陷阱清單和一頁速記。":
+     know<FLASHCARDS.length/2?"建議下一步：閃卡先跑一輪，把電子數和電位值記熟。":
+     done<QUIZ.length?"建議下一步：把標記題做完，錯題本就是你的弱點清單。":
+     "建議下一步：重做錯題＋只看不熟的閃卡。");
+}
+
+/* 初始化 */
+fcRender(); qRender(); updateHomeProgress();
+goPage("home");
+</script>
+</body>
+</html>
